@@ -1,8 +1,423 @@
 {
-  "generatedAtUtc": "2026-11-29T09:03:00.000000+00:00",
-  "generatedAtIst": "Sunday, 29 November 2026, 2:33 PM IST",
-  "totalCount": 402,
+  "generatedAtUtc": "2026-12-01T10:02:40.440098Z",
+  "generatedAtIst": "01-Dec-2026 IST",
+  "totalCount": 447,
   "jobs": [
+    {
+      "id": "teleperformance_chat_mohali",
+      "role": "Chat Process Associate",
+      "company": "Teleperformance",
+      "location": "Mohali, India",
+      "workMode": "Not specified",
+      "ctc": "₹2.4–3 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Chat Support",
+        "Communication"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Chat support process role for fresh graduates. Apply by 30 Dec 2026.",
+      "publishedMillis": 1796104800000,
+      "applyUrl": "https://www.talentd.in/jobs/teleperformance-mohali-is-hiring-chat-process-associate",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "sp_global_corp_actions_gurugram",
+      "role": "Corporate Actions Analyst",
+      "company": "S&P Global",
+      "location": "Gurugram, India",
+      "workMode": "Not specified",
+      "ctc": "₹6–11 LPA",
+      "batch": "2024–2026 Graduates",
+      "skills": [
+        "Capital Markets",
+        "Corporate Actions",
+        "Data Validation",
+        "Excel"
+      ],
+      "eligibility": "2024–2026 graduates, freshers eligible",
+      "summary": "Corporate actions analyst role for fresh graduates in capital markets data. Apply by 5 Dec 2026.",
+      "publishedMillis": 1796101200000,
+      "applyUrl": "https://www.talentd.in/jobs/s-p-global-hiring-corporate-actions-associate-gurgaon-freshers-eligible",
+      "field": "Banking & Finance",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "synopsys_cad_apprentice_noida",
+      "role": "CAD Design Support Apprentice",
+      "company": "Synopsys",
+      "location": "Noida, India",
+      "workMode": "Not specified",
+      "ctc": "₹3–4.2 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "C/C++",
+        "Linux",
+        "Python",
+        "Shell",
+        "TCL",
+        "Unix"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Apprentice role supporting CAD design flows.",
+      "publishedMillis": 1796097600000,
+      "applyUrl": "https://www.talentd.in/jobs/synopsys-noida-hiring-cad-design-support-apprentice-freshers",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "zensar_dotnet_fullstack_pune",
+      "role": ".NET Full-Stack Developer",
+      "company": "Zensar",
+      "location": "Pune, India",
+      "workMode": "Not specified",
+      "ctc": "₹8–12 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        ".NET Core",
+        "Angular",
+        "C#",
+        "JavaScript",
+        "React"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Full-stack developer role for fresh graduates. Apply by 6 Dec 2026.",
+      "publishedMillis": 1796094000000,
+      "applyUrl": "https://www.talentd.in/jobs/zensar-is-hiring-dotnet-full-stack-developer-in-pune-india",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "citi_kyc_ops_mumbai_a",
+      "role": "KYC Operations Analyst",
+      "company": "Citi",
+      "location": "Mumbai, India",
+      "workMode": "Hybrid",
+      "ctc": "₹5–8 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "AML",
+        "KYC",
+        "Regulatory Compliance",
+        "Risk Controls"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "KYC and AML operations role for fresh graduates.",
+      "publishedMillis": 1796094000000,
+      "applyUrl": "https://www.talentd.in/jobs/citi-hiring-kyc-operations-analyst-in-mumbai-hybrid",
+      "field": "Banking & Finance",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "hcltech_l1_rds_noida",
+      "role": "L1 Remote Desktop Support Analyst",
+      "company": "HCLTech",
+      "location": "Noida, India",
+      "workMode": "Not specified",
+      "ctc": "₹1.8–3.2 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Hardware Troubleshooting",
+        "Network Troubleshooting",
+        "Ticketing Systems"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "L1 remote desktop support for fresh graduates. Apply by 28 Feb 2027.",
+      "publishedMillis": 1796094000000,
+      "applyUrl": "https://www.talentd.in/jobs/hcltech-hiring-analyst-support-operations-in-noida-apply-now-10",
+      "field": "Operations & Customer Support",
+      "type": "Tech"
+    },
+    {
+      "id": "niit_training_coordinator_gurugram",
+      "role": "Training Coordinator",
+      "company": "NIIT",
+      "location": "Gurugram, India",
+      "workMode": "Not specified",
+      "ctc": "₹2.2–3.4 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "LMS",
+        "Microsoft Excel"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Training coordination role for fresh graduates.",
+      "publishedMillis": 1796090400000,
+      "applyUrl": "https://www.talentd.in/jobs/niit-hiring-associate-training-coordinator-gurgaon-freshers-eligible-2",
+      "field": "HR & Admin",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "genpact_ts_moderation_hyd_1",
+      "role": "Associate, T&S Moderation Services",
+      "company": "Genpact",
+      "location": "Hyderabad, India",
+      "workMode": "Not specified",
+      "ctc": "₹3.5–5 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Data Privacy",
+        "Trust and Safety",
+        "HubSpot"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Trust & safety moderation role for fresh graduates. Apply by 31 Jan 2027.",
+      "publishedMillis": 1796090400000,
+      "applyUrl": "https://www.talentd.in/jobs/genpact-hiring-associate-t-s-moderation-services-in-hyderabad-2",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "genpact_ts_moderation_hyd_3",
+      "role": "Associate, Trust and Safety Moderation Services",
+      "company": "Genpact",
+      "location": "Hyderabad, India",
+      "workMode": "Not specified",
+      "ctc": "₹2–3.2 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Content Management",
+        "Data Privacy",
+        "Trust and Safety"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Trust & safety moderation role for fresh graduates. Apply by 31 Jan 2027.",
+      "publishedMillis": 1796090400000,
+      "applyUrl": "https://www.talentd.in/jobs/genpact-hiring-associate-t-s-moderation-services-in-hyderabad",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "deutsche_bank_apprentice_property_mumbai",
+      "role": "Apprentice, Property Controlling",
+      "company": "Deutsche Bank",
+      "location": "Mumbai, India",
+      "workMode": "Not specified",
+      "ctc": "₹2.4–3 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Accounting",
+        "Financial Reporting",
+        "Microsoft Excel"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Apprenticeship in property controlling and financial reporting.",
+      "publishedMillis": 1796090400000,
+      "applyUrl": "https://www.talentd.in/jobs/deutsche-bank-is-hiring-apprentices-in-mumbai-2026-2027-1",
+      "field": "Banking & Finance",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "wipro_tech_support_pune",
+      "role": "Technical Support Associate",
+      "company": "Wipro",
+      "location": "Pune, India",
+      "workMode": "Not specified",
+      "ctc": "₹1.8–3.2 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Investment Banking",
+        "Loan Processing",
+        "Technical Support"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Technical support associate role for fresh graduates. Apply by 10 Dec 2026.",
+      "publishedMillis": 1796090400000,
+      "applyUrl": "https://www.talentd.in/jobs/wipro-hiring-associate-in-pune-technical-support-role-1",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "deloitte_data_prep_reporting_hyd",
+      "role": "Data Preparation and Reporting Associate",
+      "company": "Deloitte",
+      "location": "Hyderabad, India",
+      "workMode": "Not specified",
+      "ctc": "₹3.5–6.5 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Microsoft Excel",
+        "PowerPoint",
+        "Power BI",
+        "Tableau"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Data preparation and reporting role for fresh graduates.",
+      "publishedMillis": 1796086800000,
+      "applyUrl": "https://www.talentd.in/jobs/deloitte-hiring-services-associate-data-preparation-and-reporting-hyderabad",
+      "field": "Consulting & Analytics",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "eaton_apprentice_finance_pune",
+      "role": "Apprentice Finance",
+      "company": "Eaton",
+      "location": "Pune, India",
+      "workMode": "Not specified",
+      "ctc": "₹1.8–3 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "GAAP",
+        "MS Excel",
+        "MS PowerPoint",
+        "MS Word"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Finance apprenticeship for fresh graduates.",
+      "publishedMillis": 1796086800000,
+      "applyUrl": "https://www.talentd.in/jobs/eaton-hiring-apprentice-finance-in-pune-apply-now",
+      "field": "Banking & Finance",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "teleperformance_ar_exec_chennai",
+      "role": "Account Receivable Executive",
+      "company": "Teleperformance",
+      "location": "Chennai, India",
+      "workMode": "Not specified",
+      "ctc": "₹2.8–4.5 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Accounts Receivable",
+        "Excel",
+        "Salesforce",
+        "SAP"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Accounts receivable executive role for fresh graduates.",
+      "publishedMillis": 1796086800000,
+      "applyUrl": "https://www.talentd.in/jobs/teleperformance-chennai-hiring-executive-account-receivable-req-2026-62921",
+      "field": "Banking & Finance",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "unisys_d365_support_bengaluru",
+      "role": "Dynamics 365 Support Associate Engineer",
+      "company": "Unisys",
+      "location": "Bengaluru, India",
+      "workMode": "Not specified",
+      "ctc": "₹3.5–6 LPA",
+      "batch": "2024–2026 Graduates",
+      "skills": [
+        "Dynamics 365",
+        "ITIL",
+        "ServiceNow",
+        "SQL"
+      ],
+      "eligibility": "2024–2026 graduates, freshers eligible",
+      "summary": "Dynamics 365 support engineer role for fresh graduates.",
+      "publishedMillis": 1796086800000,
+      "applyUrl": "https://www.talentd.in/jobs/unisys-hiring-associate-engineer-dynamics-365-support-bangalore-freshers-eligible",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "genpact_domain_analytics_gurugram",
+      "role": "Domain Analytics Analyst",
+      "company": "Genpact",
+      "location": "Gurugram, India",
+      "workMode": "Hybrid",
+      "ctc": "₹6–9 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Power BI",
+        "Python",
+        "SQL",
+        "Tableau",
+        "VBA"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Analytics analyst role for fresh graduates. Apply by 16 Feb 2027.",
+      "publishedMillis": 1796083200000,
+      "applyUrl": "https://www.talentd.in/jobs/genpact-hiring-analyst-domain-analytics-gurgaon-apply-now",
+      "field": "Consulting & Analytics",
+      "type": "Tech"
+    },
+    {
+      "id": "wipro_tech_support_kolkata",
+      "role": "Technical Support Associate",
+      "company": "Wipro",
+      "location": "Kolkata, India",
+      "workMode": "Not specified",
+      "ctc": "₹3 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Billing Systems",
+        "Metering",
+        "RAVE"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Technical support associate role for fresh graduates. Apply by 31 Dec 2026.",
+      "publishedMillis": 1796083200000,
+      "applyUrl": "https://www.talentd.in/jobs/wipro-kolkata-hiring-associate-technical-support-fresher-roles",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "ibm_process_assoc_gurugram",
+      "role": "Process Associate",
+      "company": "IBM",
+      "location": "Gurugram, India",
+      "workMode": "Not specified",
+      "ctc": "₹3 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Healthcare",
+        "MS Office",
+        "Order Management"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Order management process associate for fresh graduates.",
+      "publishedMillis": 1796083200000,
+      "applyUrl": "https://www.talentd.in/jobs/ibm-gurgaon-hiring-process-associate-order-management-freshers-eligible-12",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "state_street_tech_early_career_bengaluru",
+      "role": "Technology Early Career Program",
+      "company": "State Street",
+      "location": "Bengaluru, India",
+      "workMode": "Not specified",
+      "ctc": "₹8–12 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "AWS",
+        "Azure",
+        "Git",
+        "Python",
+        "PyTorch",
+        "SQL"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Early-career technology programme for fresh graduates. Apply by 3 Dec 2026.",
+      "publishedMillis": 1796083200000,
+      "applyUrl": "https://www.talentd.in/jobs/state-street-tech-early-career-program-in-bangalore-freshers",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "pwc_forensic_services_assoc_bengaluru",
+      "role": "Forensic Services Associate",
+      "company": "PwC",
+      "location": "Bengaluru, India",
+      "workMode": "Not specified",
+      "ctc": "₹12–18 LPA",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Data Analytics",
+        "Financial Crime Compliance",
+        "Forensic Accounting",
+        "Fraud Detection"
+      ],
+      "eligibility": "2025/2026 graduates, freshers",
+      "summary": "Forensic services associate role for fresh graduates. Apply by 14 Dec 2026.",
+      "publishedMillis": 1796083200000,
+      "applyUrl": "https://www.talentd.in/jobs/pwc-hiring-forensic-associate-in-bengaluru-fraud-investigations",
+      "field": "Consulting & Analytics",
+      "type": "Non-Tech"
+    },
     {
       "id": "rockwell_engineer_in_training_2026",
       "role": "Engineer In Training",
@@ -89,6 +504,25 @@
       "publishedMillis": 1795773600000,
       "applyUrl": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Hyderabad---Salarpuria/Audit-and-Assurance---Internal-Audit---Associate---CS---G_DB_010200-1",
       "field": "Finance & Accounting",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "infosys_data_chennai",
+      "role": "Data Process Fresher",
+      "company": "Infosys BPM",
+      "location": "Chennai, TN",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "2025/2026",
+      "skills": [
+        "Data Processing",
+        "Communication"
+      ],
+      "eligibility": "BCom/BBA/BBM/BCA/BSc freshers",
+      "summary": "Data process role for freshers.",
+      "publishedMillis": 1795737600000,
+      "applyUrl": "https://www.naukri.com/infosys-bpm-jobs-careers-134867?experience=0",
+      "field": "Operations",
       "type": "Non-Tech"
     },
     {
@@ -181,6 +615,50 @@
       "type": "Tech"
     },
     {
+      "id": "ibm_system_support_rep_142095",
+      "role": "System Support Representative",
+      "company": "IBM",
+      "location": "Hyderabad, Pune, Gurugram, Chennai, Noida, Bengaluru and New Delhi",
+      "workMode": "Hybrid",
+      "ctc": "Not disclosed",
+      "batch": "Freshers",
+      "skills": [
+        "Hardware Support",
+        "Networking",
+        "Operating Systems",
+        "Troubleshooting",
+        "Customer Service"
+      ],
+      "eligibility": "0 years of experience; B.E./B.Tech in Electronics, Electronics & Communications or Information Technology; no backlogs at selection",
+      "summary": "Entry-level technical services role supporting installation, maintenance and troubleshooting of IBM and multi-vendor systems for customers.",
+      "publishedMillis": 1795717800000,
+      "applyUrl": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142095",
+      "field": "IT Support & Infrastructure",
+      "type": "Tech"
+    },
+    {
+      "id": "amex_apprentice_26016649",
+      "role": "Apprentice",
+      "company": "American Express",
+      "location": "Gurugram, India",
+      "workMode": "Hybrid",
+      "ctc": "₹25,000–₹35,000 per month (reported stipend; confirm on employer portal)",
+      "batch": "2024, 2025, 2026",
+      "skills": [
+        "Programming Basics",
+        "SQL",
+        "Software Testing",
+        "Microsoft Office",
+        "Analytical Skills"
+      ],
+      "eligibility": "Fresh diploma holders and university graduates; 3-year diploma or bachelor's degree (B.Sc, BCA, B.E, B.Tech, BBA, B.Com); 2024–2026 batches; no prior full-time corporate experience",
+      "summary": "Paid apprenticeship providing practical exposure to technology, software quality, testing, databases and business operations.",
+      "publishedMillis": 1795717800000,
+      "applyUrl": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016649",
+      "field": "Apprenticeships & Financial Technology",
+      "type": "Tech"
+    },
+    {
       "id": "genpact_associate_fa_ap_hyd",
       "role": "Associate, F&A (Accounts Payable)",
       "company": "Genpact",
@@ -199,6 +677,46 @@
       "publishedMillis": 1795712400000,
       "applyUrl": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Associate---F-A---AP-5A_JR10037627",
       "field": "Finance & Accounting",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "hcltech_ccr_noida_20261128",
+      "role": "Customer Care Representative - Freshers",
+      "company": "HCLTech",
+      "location": "Noida, UP",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Any Graduate Fresher",
+      "skills": [
+        "Customer Service",
+        "Voice Process",
+        "Communication"
+      ],
+      "eligibility": "Freshers, Any Grad/UG (restrictions as per posting)",
+      "summary": "Customer service executive fresher walk-in role.",
+      "publishedMillis": 1795651200000,
+      "applyUrl": "https://in.linkedin.com/jobs/view/hcl-tech-walk-in-fresher-noida-28-nov-2026-at-hcltech-4495586503",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "infosys_bpm_process_exec_pune",
+      "role": "Process Executive",
+      "company": "Infosys BPM",
+      "location": "Pune, MH",
+      "workMode": "Work from Office",
+      "ctc": "Not disclosed",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "MS Office",
+        "Data Processing",
+        "BPO"
+      ],
+      "eligibility": "BCom/BBA/BBM 2025-2026 graduates, Fresher",
+      "summary": "Process executive role for fresh graduates.",
+      "publishedMillis": 1795651200000,
+      "applyUrl": "https://career.infosys.com/jobdesc?jobReferenceCode=PROGEN-EXTERNAL-256638&sourceId=41",
+      "field": "Operations",
       "type": "Non-Tech"
     },
     {
@@ -309,6 +827,50 @@
       "type": "Tech"
     },
     {
+      "id": "shell_associate_engineer_cmms",
+      "role": "Associate Engineer – Computerized Maintenance Management System",
+      "company": "Shell",
+      "location": "Chennai, India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "Fresh graduates",
+      "skills": [
+        "Information Management",
+        "Data Management",
+        "Document Control",
+        "Asset Data",
+        "Data Accuracy"
+      ],
+      "eligibility": "Fresh graduate or up to 6 months of experience; degree stream not specified in the posting",
+      "summary": "Early-career information management role maintaining engineering documents, asset master data and maintenance-system records.",
+      "publishedMillis": 1795631400000,
+      "applyUrl": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/SHELL-CENTRE--CHENNAI/Associate-Engineer--Computerized-Maintenance-Management-System-_R215745",
+      "field": "Operations & Data Management",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "michelin_support_engineer_trainee_pune",
+      "role": "Support Engineer Trainee",
+      "company": "Michelin",
+      "location": "Pune, India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "Recent graduates",
+      "skills": [
+        "Technical Support",
+        "SQL",
+        "Programming",
+        "System Monitoring",
+        "Troubleshooting"
+      ],
+      "eligibility": "Freshers; bachelor's degree in Computer Science, B.Sc IT or equivalent; willingness to work rotational shifts",
+      "summary": "Application support trainee role troubleshooting technical and functional issues for global users and supporting system improvements.",
+      "publishedMillis": 1795631400000,
+      "applyUrl": "https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Pune/Support-engineer-Trainee_R-2026040810",
+      "field": "IT Support & Infrastructure",
+      "type": "Tech"
+    },
+    {
       "id": "hcl_noida_fresher_voice_28nov",
       "role": "Customer Care Representative - Fresher",
       "company": "HCLTech",
@@ -326,6 +888,25 @@
       "publishedMillis": 1795586846000,
       "applyUrl": "https://in.linkedin.com/jobs/view/hcl-tech-walk-in-fresher-noida-28-nov-2026-at-hcltech-4494644456",
       "field": "Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "indiamart_sales_exec_mumbai",
+      "role": "Sales Executive",
+      "company": "IndiaMART",
+      "location": "Mumbai",
+      "workMode": "Field",
+      "ctc": "Not disclosed",
+      "batch": "MBA Marketing Freshers 2026",
+      "skills": [
+        "Sales",
+        "Lead Generation"
+      ],
+      "eligibility": "MBA Marketing Freshers",
+      "summary": "Fresher sales role.",
+      "publishedMillis": 1795564800000,
+      "applyUrl": "https://in.jobrapido.com/jobpreview/4194093530496368640",
+      "field": "Sales",
       "type": "Non-Tech"
     },
     {
@@ -1276,6 +1857,28 @@
       "type": "Non-Tech"
     },
     {
+      "id": "honeywell_security_engineer_i",
+      "role": "Security Engineer I (Product Security Operations)",
+      "company": "Honeywell",
+      "location": "Bengaluru, India",
+      "workMode": "Hybrid",
+      "ctc": "Not disclosed",
+      "batch": "Not specified",
+      "skills": [
+        "PKI",
+        "Code Signing",
+        "Jira",
+        "Information Security",
+        "Python"
+      ],
+      "eligibility": "0–2 years of experience; freshers explicitly accepted; bachelor's degree in cybersecurity, computer science, information systems, software engineering, electrical engineering or related field",
+      "summary": "Beginning-level product security operations role supporting PKI and code-signing queues, request triage, documentation and operational reporting.",
+      "publishedMillis": 1795545000000,
+      "applyUrl": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160533",
+      "field": "Cybersecurity",
+      "type": "Tech"
+    },
+    {
       "id": "wipro_graduate_trainee_developer_blr",
       "role": "Graduate Trainee Developer (Associate Developer)",
       "company": "Wipro",
@@ -1679,6 +2282,25 @@
       "publishedMillis": 1795305600000,
       "applyUrl": "https://in.jobrapido.com/jobpreview/5371541291228200960?utm_source=bingjobs",
       "field": "Sales",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "wipro_voice_noida",
+      "role": "Associate - International Voice Process",
+      "company": "Wipro",
+      "location": "Noida, UP",
+      "workMode": "Onsite",
+      "ctc": "Up to 4.2 LPA",
+      "batch": "Graduates",
+      "skills": [
+        "Communication",
+        "Voice Support"
+      ],
+      "eligibility": "0-3 years, eligible graduates",
+      "summary": "UK voice process associate role.",
+      "publishedMillis": 1795219200000,
+      "applyUrl": "https://in.jobrapido.com/jobpreview/3221245367362256896",
+      "field": "Customer Support",
       "type": "Non-Tech"
     },
     {
@@ -2145,6 +2767,53 @@
       "type": "Tech"
     },
     {
+      "id": "qualcomm_cpu_software_engineer",
+      "role": "CPU Software Engineer",
+      "company": "Qualcomm",
+      "location": "Bengaluru, India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "Not specified",
+      "skills": [
+        "C",
+        "C++",
+        "Java",
+        "Python",
+        "Git",
+        "APIs"
+      ],
+      "eligibility": "Freshers / 0–1 years; bachelor's degree in Engineering, Information Systems, Computer Science or related field",
+      "summary": "Entry-level CPU software engineering role involving embedded and cloud-edge software development, unit testing, debugging and integration.",
+      "publishedMillis": 1795113000000,
+      "applyUrl": "https://careers.qualcomm.com/careers/job/446722234783-cpu-software-engineer-bangalore-india?domain=qualcomm.com",
+      "field": "Technology & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "quantela_angular_developer_fresher",
+      "role": "Angular Developer – Fresher",
+      "company": "Quantela",
+      "location": "Hyderabad, India",
+      "workMode": "Onsite / see employer posting",
+      "ctc": "Not disclosed",
+      "batch": "Not specified",
+      "skills": [
+        "Angular",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "REST APIs",
+        "Git"
+      ],
+      "eligibility": "Fresher; B.Tech/B.E/M.Tech/MCA in Computer-related disciplines",
+      "summary": "Full-time frontend development role building web applications for government and public-service platforms.",
+      "publishedMillis": 1795113000000,
+      "applyUrl": "https://careers.quantela.com/jobs/Cns1ioUkggb3/angular-developer-fresher",
+      "field": "Technology & Engineering",
+      "type": "Tech"
+    },
+    {
       "id": "bruker_graduate_apprentice_2026",
       "role": "Graduate Apprentice Trainee - Application Scientist",
       "company": "Bruker",
@@ -2163,6 +2832,27 @@
       "publishedMillis": 1795059088000,
       "applyUrl": "https://in.linkedin.com/jobs/view/graduate-apprentice-trainee-application-scientist-at-bruker-4492428426",
       "field": "Engineering & Science",
+      "type": "Tech"
+    },
+    {
+      "id": "testometer_sdet_pune",
+      "role": "Associate Software Development Engineer in Test (SDET)",
+      "company": "TestoMeter EduTech",
+      "location": "Pune, MH",
+      "workMode": "Onsite",
+      "ctc": "4.5 LPA + variable",
+      "batch": "Recent Graduates",
+      "skills": [
+        "Testing",
+        "QA",
+        "Java/Python",
+        "SQL"
+      ],
+      "eligibility": "Freshers with QA training",
+      "summary": "Entry-level SDET role.",
+      "publishedMillis": 1795046400000,
+      "applyUrl": "https://in.linkedin.com/jobs/view/associate-software-development-engineer-in-test-sdet-%E2%80%93-freshers-at-testometer-edutech-4492424383",
+      "field": "Technology",
       "type": "Tech"
     },
     {
@@ -2273,6 +2963,28 @@
       "type": "Tech"
     },
     {
+      "id": "ingersoll_rand_get_sales_pune",
+      "role": "Graduate Engineer Trainee (GET) – Sales",
+      "company": "Ingersoll Rand",
+      "location": "Pune / Mumbai, India",
+      "workMode": "Field / Customer-facing; see employer posting",
+      "ctc": "Not disclosed",
+      "batch": "Fresh graduates",
+      "skills": [
+        "Mechanical Engineering",
+        "Electrical Engineering",
+        "Industrial Sales",
+        "Customer Engagement",
+        "Market Research"
+      ],
+      "eligibility": "Fresh graduates or candidates with up to 1 year of experience; bachelor's degree in Mechanical, Electrical, Industrial, Mechatronics or related engineering discipline",
+      "summary": "Structured trainee role learning industrial products and sales, supporting customer engagement, quotations, market development and sales operations.",
+      "publishedMillis": 1795026600000,
+      "applyUrl": "https://careers.irco.com/job/Pune-Graduate-Engineer-Trainee-MH-411001/1452100100/",
+      "field": "Sales & Engineering",
+      "type": "Non-Tech"
+    },
+    {
       "id": "lyros_voice_associate",
       "role": "International Voice Associate",
       "company": "Lyros Technologies",
@@ -2376,6 +3088,25 @@
       "publishedMillis": 1794960000000,
       "applyUrl": "https://mdlz.wd3.myworkdayjobs.com/en-US/External/job/Sricity-India/Team-Member-Trainee_R-182333",
       "field": "Manufacturing & Operations",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "infosys_voice_mysuru",
+      "role": "Voice Process Hindi - Income Tax",
+      "company": "Infosys BPM",
+      "location": "Mysuru, KA",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "2025 Graduates",
+      "skills": [
+        "Hindi",
+        "Voice Process"
+      ],
+      "eligibility": "BCom/BBA/BCA/BSc Freshers",
+      "summary": "Hindi voice process fresher role.",
+      "publishedMillis": 1794873600000,
+      "applyUrl": "https://www.naukri.com/infosys-bpm-jobs-careers-134867?experience=0",
+      "field": "Customer Support",
       "type": "Non-Tech"
     },
     {
@@ -2509,6 +3240,25 @@
       "type": "Non-Tech"
     },
     {
+      "id": "wipro_hr_ops_navi_mumbai",
+      "role": "HR Operations",
+      "company": "Wipro",
+      "location": "Navi Mumbai, MH",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Graduate Freshers",
+      "skills": [
+        "HR Operations",
+        "Documentation"
+      ],
+      "eligibility": "Freshers",
+      "summary": "HR operations support role.",
+      "publishedMillis": 1794528000000,
+      "applyUrl": "https://in.jobrapido.com/jobpreview/846552108248334336",
+      "field": "Human Resources",
+      "type": "Non-Tech"
+    },
+    {
       "id": "ad_automatos_get",
       "role": "Graduate Engineer Trainee",
       "company": "AD Automatos",
@@ -2568,6 +3318,135 @@
       "applyUrl": "https://in.jobrapido.com/jobpreview/9093058091603197952?utm_source=bingjobs",
       "field": "Energy",
       "type": "Tech"
+    },
+    {
+      "id": "infineon_ygt_blr_2026",
+      "role": "Young Graduate Trainee",
+      "company": "Infineon Technologies",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Recent Graduates / 0-3 Years",
+      "skills": [
+        "RF Validation",
+        "Electronics Testing",
+        "Python",
+        "Scripting",
+        "Lab Characterization"
+      ],
+      "eligibility": "Graduates from Electronics, Telecommunications, Electrical Engineering, Embedded Systems, or related disciplines; 0-3 years",
+      "summary": "Lab characterization, validation, and testing of wireless and IoT connectivity hardware and test scripts.",
+      "publishedMillis": 1764460800000,
+      "applyUrl": "https://www.hireclap.com/jobs/young-graduate-trainee-bangalore-infineon-31888",
+      "field": "Core Engineering & R&D",
+      "type": "Tech"
+    },
+    {
+      "id": "cognizant_gis_fresher_pune_2026",
+      "role": "Hiring Freshers For GIS (0-1 Years)",
+      "company": "Cognizant",
+      "location": "Pune, India",
+      "workMode": "Remote",
+      "ctc": "INR 2,00,000 - 2,25,000 PA",
+      "batch": "Freshers / 0-1 Year",
+      "skills": [
+        "GIS",
+        "ArcGIS",
+        "MapInfo",
+        "Google Earth"
+      ],
+      "eligibility": "Freshers with 0-1 year experience and familiarity with GIS mapping tools",
+      "summary": "Entry-level geographic information systems and spatial data mapping role.",
+      "publishedMillis": 1764288000000,
+      "applyUrl": "https://www.naukri.com/process-executive-cognizant-jobs",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "cognizant_pe_mapping_hyd_2026",
+      "role": "PE - Fresher Mapping Role",
+      "company": "Cognizant",
+      "location": "Hyderabad, India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "Freshers",
+      "skills": [
+        "Data Mapping",
+        "Logical Analysis",
+        "Communication"
+      ],
+      "eligibility": "Freshers (0 years experience) with analytical/logical skills and communication skills",
+      "summary": "Process executive role focused on data mapping and operational workflows.",
+      "publishedMillis": 1764288000000,
+      "applyUrl": "https://www.naukri.com/process-executive-cognizant-jobs",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "capgemini_csg_noida_2026",
+      "role": "Contact Support Group (CSG) - IT Support",
+      "company": "Capgemini",
+      "location": "Noida, India",
+      "workMode": "Onsite",
+      "ctc": "INR 3,25,000 PA",
+      "batch": "2026 Graduates",
+      "skills": [
+        "IT Support",
+        "Troubleshooting",
+        "English Communication",
+        "Basic Computing"
+      ],
+      "eligibility": "Any 3-year graduate degree or diploma from the 2026 batch; no active backlogs; willing to work 24x7 rotational/night shifts",
+      "summary": "24x7 IT infrastructure and service desk support resolving user incidents and requests across voice, chat, and email.",
+      "publishedMillis": 1764201600000,
+      "applyUrl": "https://commonjobs.in/job/capgemini-superset-registration-for-contact-support-group-csg-capgemini-exceller-noida-2026-graduates-h2/",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "ey_associate_analyst_gtm_2026",
+      "role": "Associate Analyst - GTM Content Delivery Support",
+      "company": "EY (Ernst & Young)",
+      "location": "India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Freshers",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "jQuery",
+        "Python",
+        "CMS",
+        "Microsoft Office"
+      ],
+      "eligibility": "Graduates with basic knowledge of web production technologies and digital content workflows; freshers eligible",
+      "summary": "Supports digital publishing, web template updates, and content operations using CMS and productivity tools.",
+      "publishedMillis": 1764115200000,
+      "applyUrl": "https://codembs.com/careers/ey-associate-analyst-gtm-content-delivery-1681365",
+      "field": "Analytics, Content & Digital Operations",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "razorpay_assoc_biz_ops_2026",
+      "role": "Associate, Business Operations",
+      "company": "Razorpay",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Freshers / 0-2 Years",
+      "skills": [
+        "Customer Support",
+        "Communication",
+        "CRM / Ticketing Tools",
+        "Problem Solving"
+      ],
+      "eligibility": "Bachelor's degree or equivalent; 0-2 years experience (freshers welcome); strong English and Hindi communication",
+      "summary": "Frontline merchant and customer support operations handling queries, troubleshooting, and ticketing SLAs in rotational shifts.",
+      "publishedMillis": 1764115200000,
+      "applyUrl": "https://haystackapp.io/jobs/4a22a593-570d-4c84-acb3-6b8cfd6413ea",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
     },
     {
       "id": "sap_ai_app_eng_assoc_blr_2026",
@@ -3160,6 +4039,71 @@
       "type": "Tech"
     },
     {
+      "id": "microsoft_swe_apprentice_2026",
+      "role": "Software Engineer Apprenticeship (2026 Graduates)",
+      "company": "Microsoft",
+      "location": "India (Multiple Cities)",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "2026 Graduates",
+      "skills": [
+        "Java",
+        "Python",
+        "HTML5",
+        "Data Structures & Algorithms",
+        "Operating Systems"
+      ],
+      "eligibility": "2026 graduates with a Bachelor's degree in CS, Engineering, or related field; no active backlogs; no prior full-time employment",
+      "summary": "Software engineering apprenticeship designing, building, and testing software alongside engineering teams.",
+      "publishedMillis": 1764028800000,
+      "applyUrl": "https://www.jobleads.com/in/job/software-engineer-apprenticeship-2026-graduates--india--e65fb2da3b1eec8188fdc413a3d95150a",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "amazon_sde1_2026_india",
+      "role": "Software Dev Engineer I, Amazon University Talent Acquisition",
+      "company": "Amazon",
+      "location": "Bengaluru, Hyderabad, Chennai, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "2026 Graduates",
+      "skills": [
+        "Distributed Systems",
+        "Algorithms",
+        "Relational Databases",
+        "Software Design"
+      ],
+      "eligibility": "Bachelor's degree or above in Computer Science, Computer Engineering, or related field; graduated in 2026",
+      "summary": "Entry-level software development engineer role building scalable distributed systems and customer-facing services.",
+      "publishedMillis": 1764028800000,
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10454438/software-dev-engineer-i-amazon-university-talent-acquisition",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "aon_ase_gurugram_2026",
+      "role": "Associate Software Engineer",
+      "company": "Aon",
+      "location": "Gurugram, India",
+      "workMode": "Hybrid",
+      "ctc": "Not disclosed",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "C#/.NET",
+        "SQL Server",
+        "React",
+        "DSA",
+        "OOP"
+      ],
+      "eligibility": "2025 or 2026 graduates with a Bachelor's degree in IT, Computer Science, Statistics, or Mathematics; 0-1 year experience",
+      "summary": "Full-stack application development across .NET services, SQL Server, and React frontends with AI-assisted workflows.",
+      "publishedMillis": 1764028800000,
+      "applyUrl": "https://www.naukri.com/job-listings-associate-software-engineer-aon-gurugram-0-to-1-years-251126504599",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
       "id": "nttdata_assoc_eng_ai_chn_2026",
       "role": "Associate Engineer - AI Services",
       "company": "NTT DATA",
@@ -3617,6 +4561,47 @@
       "publishedMillis": 1764009000000,
       "applyUrl": "https://in.indeed.com/q-fresher-supply-chain-l-mumbai,-maharashtra-jobs.html",
       "field": "Finance & Accounting",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "ltts_get_associate_2026",
+      "role": "Associate Engineer Trainee (GET Off Campus Drive)",
+      "company": "L&T Technology Services",
+      "location": "Bengaluru, Chennai, Mysuru, Hyderabad, Pune, Mumbai, Vadodara, New Delhi, India",
+      "workMode": "Onsite",
+      "ctc": "INR 4,00,100 PA",
+      "batch": "2026 Graduates",
+      "skills": [
+        "Engineering Fundamentals",
+        "Technical Troubleshooting",
+        "Documentation"
+      ],
+      "eligibility": "BE/BTech 2026 batch in Mechanical, Aeronautical, Electrical, Metallurgical, Biochemistry, or Biotechnology; 60% or 6.75 CGPA; no backlogs",
+      "summary": "Graduate engineering trainee program with initial classroom training followed by on-the-job engineering assignments.",
+      "publishedMillis": 1763942400000,
+      "applyUrl": "https://campustodrive.com/job/ltts-get-off-campus-drive-2026-associate-engineer-trainee/",
+      "field": "Core Engineering & R&D",
+      "type": "Tech"
+    },
+    {
+      "id": "hitachi_vantara_proj_coord_2026",
+      "role": "Project Coordinator Associate (Fresher)",
+      "company": "Hitachi Vantara",
+      "location": "Hyderabad, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Project Coordination",
+        "Scheduling",
+        "Documentation",
+        "Communication"
+      ],
+      "eligibility": "FY 2025-26 BBA, MBA, B.Tech, or B.E. graduates (IT, CSE, Biotech, Chemical, and Biomedical branches excluded)",
+      "summary": "Supports project and delivery teams with scheduling, tracking action items, meeting coordination, and documentation.",
+      "publishedMillis": 1763942400000,
+      "applyUrl": "https://hirepathwayjobs.in/jobs/HITACHI-1.html",
+      "field": "Project Management & Operations",
       "type": "Non-Tech"
     },
     {
@@ -4115,6 +5100,30 @@
       "applyUrl": "https://unstop.com/job-openings/google-jobs-in-pune",
       "field": "Management & Sales",
       "type": "Non-Tech"
+    },
+    {
+      "id": "deltek_ase_remote_2026",
+      "role": "Associate Software Engineer",
+      "company": "Deltek",
+      "location": "India",
+      "workMode": "Remote",
+      "ctc": "Not disclosed",
+      "batch": "Freshers",
+      "skills": [
+        ".NET",
+        "Java",
+        "JavaScript",
+        "APIs",
+        "Databases",
+        "Git",
+        "CI/CD"
+      ],
+      "eligibility": "Entry-level candidates/freshers with hands-on project or internship experience in an object-oriented language",
+      "summary": "Remote software engineering role developing and maintaining enterprise and cloud software products.",
+      "publishedMillis": 1763856000000,
+      "applyUrl": "https://www.jobleads.com/in/job/associate-software-engineer--india--ed75e349a1895787c9c60be91a697379d",
+      "field": "Tech & Engineering",
+      "type": "Tech"
     },
     {
       "id": "siemens_swe_intern_noida_2026",
@@ -5621,31 +6630,6 @@
       "type": "Tech"
     },
     {
-      "id": "amazon_sde_i_university_2025_26",
-      "role": "Software Dev Engineer I, Amazon University Talent Acquisition",
-      "company": "Amazon",
-      "location": "Bengaluru, Hyderabad, Chennai + other India locations",
-      "workMode": "Onsite",
-      "ctc": "Not disclosed",
-      "batch": "2025 / 2026 Graduates",
-      "skills": [
-        "C/C++",
-        "Python",
-        "Java",
-        "Perl",
-        "Algorithms",
-        "Data Structures",
-        "Object-oriented design",
-        "Distributed systems"
-      ],
-      "eligibility": "Bachelor’s or higher in Computer Science, Computer Engineering or related field; 2025 or 2026 graduates only",
-      "summary": "University hiring track for building large-scale distributed systems and services.",
-      "publishedMillis": 0,
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition",
-      "field": "Tech & Engineering",
-      "type": "Tech"
-    },
-    {
       "id": "zycus_graduate_solution_consultant_2026",
       "role": "Graduate Solution Consultant (Pre-Sales)",
       "company": "Zycus",
@@ -6202,26 +7186,6 @@
       "type": "Tech"
     },
     {
-      "id": "infosys_bpm_process_exec_pune",
-      "role": "Process Executive",
-      "company": "Infosys BPM",
-      "location": "Pune, Maharashtra, India",
-      "workMode": "Onsite",
-      "ctc": "Not disclosed",
-      "batch": "2025 / 2026 Graduates",
-      "skills": [
-        "MS Office",
-        "Data Handling",
-        "SLA Compliance"
-      ],
-      "eligibility": "BCom, BBA, BBM 2025–2026 graduates; 0–1 years experience",
-      "summary": "Entry-level non-voice process executive role in Pune requiring MS Office and data accuracy.",
-      "publishedMillis": 0,
-      "applyUrl": "https://www.naukri.com/job-listings-process-executive-infosys-bpm-limited-pune-0-to-1-years-261126911517?src=companyPageJobsMob&sid=17957351355363064&xp=3&px=1",
-      "field": "Operations & BPO",
-      "type": "Non-Tech"
-    },
-    {
       "id": "infosys_se_2027",
       "role": "System Engineer",
       "company": "Infosys",
@@ -6724,24 +7688,6 @@
       "applyUrl": "https://freshershunt.in/off-campus-drive-jobs/",
       "field": "Operations & Customer Support",
       "type": "Non-Tech"
-    },
-    {
-      "id": "aon_associate_se",
-      "role": "Associate Software Engineer",
-      "company": "Aon",
-      "location": "Gurugram, India",
-      "workMode": "Not specified",
-      "ctc": "Not disclosed",
-      "batch": "Fresher",
-      "skills": [
-        "Software Engineering"
-      ],
-      "eligibility": "Freshers",
-      "summary": "Associate Software Engineer role.",
-      "publishedMillis": 0,
-      "applyUrl": "https://freshershunt.in/off-campus-drive-jobs/",
-      "field": "Tech & Engineering",
-      "type": "Tech"
     },
     {
       "id": "coherent_driver_dev_eng",
