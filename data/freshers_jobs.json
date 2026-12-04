@@ -1,8 +1,164 @@
 {
-  "generatedAtUtc": "2026-12-03T09:46:54.669861Z",
-  "generatedAtIst": "03 Dec 2026 IST",
-  "totalCount": 673,
+  "generatedAtUtc": "2026-12-04T07:33:02.072721+00:00",
+  "generatedAtIst": "Today, 1:03 PM IST",
+  "totalCount": 735,
   "jobs": [
+    {
+      "id": "innovaccer_product_design_intern_2026",
+      "role": "Intern - Product Design",
+      "company": "Innovaccer",
+      "location": "Noida, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Current students or recent graduates",
+      "skills": [
+        "Figma",
+        "Interaction Design",
+        "Prototyping",
+        "UX Research"
+      ],
+      "eligibility": "Currently pursuing or recently completed a design degree (or equivalent); portfolio required; prior healthcare experience not required",
+      "summary": "Product design internship involving user flows, prototypes, user research, usability testing and design-system contributions.",
+      "publishedMillis": 1796342400000,
+      "applyUrl": "https://apply.workable.com/innovaccer-analytics/j/05306D3DE2/",
+      "field": "Design & UX",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "trampoline_ai_intern_marketing_2026",
+      "role": "AI Intern (Marketing)",
+      "company": "Trampoline",
+      "location": "Bengaluru, India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "Recent graduates or final-year students",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "NLP",
+        "LLM APIs",
+        "Statistics"
+      ],
+      "eligibility": "Recent graduate or final-year student; Python proficiency and ML/NLP/statistics coursework or projects",
+      "summary": "Three-to-six-month internship building machine-learning and LLM workflows for lead scoring, transcript insights and sales analytics.",
+      "publishedMillis": 1796342400000,
+      "applyUrl": "https://trampolinetech.ripplehire.com/candidate/?source=CAREERSITE&token=ckk4LwDBTT0r0ZKF2T2d",
+      "field": "AI, Machine Learning & Marketing Analytics",
+      "type": "Tech"
+    },
+    {
+      "id": "ibm_research_software_intern_2027",
+      "role": "Research / Research Software Intern",
+      "company": "IBM",
+      "location": "Bengaluru and Gurugram, India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "Currently pursuing B.E./B.Tech, M.E./M.Tech or Ph.D.",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "Machine Learning",
+        "Generative AI",
+        "Qiskit"
+      ],
+      "eligibility": "Current B.E./B.Tech, M.E./M.Tech (including dual degree) or Ph.D. students; minimum 70% or 7.0 CGPA; available May–August 2027",
+      "summary": "Summer research internship across AI and data, quantum algorithms, and research AI tracks.",
+      "publishedMillis": 1796256000000,
+      "applyUrl": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137471",
+      "field": "Research, AI & Data Science",
+      "type": "Tech"
+    },
+    {
+      "id": "greenland_sde_intern_2026",
+      "role": "Software Development Engineer Intern",
+      "company": "Greenland Investment Management",
+      "location": "Mumbai, India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "2026/2027 batch; final-year students eligible",
+      "skills": [
+        "Python",
+        "SQL",
+        "Data Structures",
+        "Algorithms",
+        "OOP",
+        "Linux",
+        "Docker",
+        "Git"
+      ],
+      "eligibility": "Currently pursuing B.Tech/B.E. or equivalent from a Tier 1 engineering institute; final-year students and 2026/2027 graduates; CGPA 8.0+",
+      "summary": "Six-month engineering internship building internal tools, reporting systems, data pipelines and workflow automation.",
+      "publishedMillis": 1796256000000,
+      "applyUrl": "https://job-boards.greenhouse.io/greenlandinvestmentmanagement/jobs/5498797008",
+      "field": "Software Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "gallagher_trainee_risk_analytics_2026",
+      "role": "Trainee - Risk Analytics",
+      "company": "Gallagher",
+      "location": "Shimoga, India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "Fresh graduates",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Data Cleaning",
+        "Python",
+        "Risk Analytics"
+      ],
+      "eligibility": "Freshers with 0–1 years of experience; graduates in mathematics, statistics, economics or engineering",
+      "summary": "Entry-level risk analytics role involving data preparation, exposure geocoding, model analysis and reporting.",
+      "publishedMillis": 1796256000000,
+      "applyUrl": "https://indiajobs-ajg.icims.com/jobs/59641/login",
+      "field": "Finance, Insurance & Risk",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "jpmorgan_analytics_solutions_associate_2026",
+      "role": "Analytics Solutions Associate",
+      "company": "JPMorgan Chase",
+      "location": "Mumbai, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Entry-level candidates",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "LLM Applications",
+        "SQL",
+        "Data Analysis"
+      ],
+      "eligibility": "Entry-level; degree in mathematics, statistics, computer science, physics, engineering, economics or a related quantitative discipline; hands-on ML/AI skills required",
+      "summary": "Capital Risk Analytics role applying Python and machine learning to large datasets and prototyping AI workflows; prior financial-services experience is not required.",
+      "publishedMillis": 1796256000000,
+      "applyUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813250",
+      "field": "Data Science, AI & Finance",
+      "type": "Tech"
+    },
+    {
+      "id": "metayb_sap_sf_trainee_consultant_2026",
+      "role": "SAP SF Trainee Consultant",
+      "company": "Metayb",
+      "location": "Chennai, India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "Fresh graduates",
+      "skills": [
+        "SAP SuccessFactors",
+        "Employee Central",
+        "MDF Objects",
+        "Excel",
+        "HR Technology"
+      ],
+      "eligibility": "Freshers with 0–1 years of experience",
+      "summary": "Full-time trainee role supporting SAP SuccessFactors configuration, documentation, testing and user acceptance testing.",
+      "publishedMillis": 1796256000000,
+      "applyUrl": "https://metayb.keka.com/careers/jobdetails/172464",
+      "field": "IT Consulting & HR Technology",
+      "type": "Tech"
+    },
     {
       "id": "infosys_internship_2026",
       "role": "Infosys Internship",
@@ -40,6 +196,186 @@
       "publishedMillis": 1796256000000,
       "applyUrl": "https://careers.ti.com/en/sites/CX/job/25020450",
       "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "amex_apprentice_product_analytics_2026",
+      "role": "Apprentice (Product & Analytics)",
+      "company": "American Express",
+      "location": "Gurugram, India",
+      "workMode": "Hybrid",
+      "ctc": "Not disclosed",
+      "batch": "Graduates and eligible students",
+      "skills": [
+        "SQL",
+        "SAS",
+        "Hive",
+        "Excel",
+        "Analytics",
+        "Product Documentation"
+      ],
+      "eligibility": "Bachelor's degree in engineering, computer science, statistics, econometrics, mathematics or operations research; analytical skills required",
+      "summary": "Product and analytics apprenticeship covering product development, dashboards, user analytics, documentation and feature testing. Apply-by date listed as 8 December 2026.",
+      "publishedMillis": 1796169600000,
+      "applyUrl": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017273",
+      "field": "Business, Product & Analytics",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "enveu_full_stack_developer_intern_2026",
+      "role": "Full-Stack Developer Intern",
+      "company": "Enveu",
+      "location": "Noida, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "2025/2026 batch; final-year students eligible",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Angular",
+        "TypeScript",
+        "MySQL",
+        "REST APIs",
+        "Git"
+      ],
+      "eligibility": "B.Tech/B.E./MCA/B.Sc. in CS, IT or related fields; 2025–2026 graduates or final-year students; academic or personal project required",
+      "summary": "Six-month full-stack internship developing APIs, web interfaces, dashboards and CMS features; performance-based PPO consideration.",
+      "publishedMillis": 1796169600000,
+      "applyUrl": "https://enveu.keka.com/careers/jobdetails/169958",
+      "field": "Software Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "enveu_devops_intern_2026",
+      "role": "DevOps Intern",
+      "company": "Enveu",
+      "location": "Noida, India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "Students and freshers",
+      "skills": [
+        "Linux",
+        "Networking",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Docker",
+        "Git",
+        "Grafana",
+        "Prometheus"
+      ],
+      "eligibility": "0–1 year of experience; bachelor's degree or diploma in computer science, IT or related technical field",
+      "summary": "Entry-level DevOps opportunity supporting infrastructure monitoring, troubleshooting, maintenance and cloud deployment processes.",
+      "publishedMillis": 1796169600000,
+      "applyUrl": "https://enveu.keka.com/careers/jobdetails/170726",
+      "field": "Cloud, DevOps & IT Operations",
+      "type": "Tech"
+    },
+    {
+      "id": "team_everest_junior_developer_2026",
+      "role": "Junior Developer - Tech Team",
+      "company": "Team Everest",
+      "location": "Chennai, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Fresh graduates",
+      "skills": [
+        "Web Development",
+        "SQL",
+        "REST APIs",
+        "Scripting",
+        "Git"
+      ],
+      "eligibility": "Freshers with 0–1 years of experience; basic programming knowledge",
+      "summary": "Full-time junior developer role building applications, websites, API integrations and automation tools.",
+      "publishedMillis": 1796169600000,
+      "applyUrl": "https://teameverest.zohorecruit.com/jobs/Careers/403323000017516160/Junior-Developer-Tech-Team?source=CareerSite",
+      "field": "Software Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "team_everest_junior_analyst_2026",
+      "role": "Junior Analyst - Data Process & Automation",
+      "company": "Team Everest",
+      "location": "Chennai, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Fresh graduates",
+      "skills": [
+        "MS Excel",
+        "Data Analysis",
+        "Statistics",
+        "Reporting",
+        "Process Automation"
+      ],
+      "eligibility": "Freshers with 0–1 years of experience",
+      "summary": "Entry-level data role involving dataset cleaning, analysis, reporting and process automation.",
+      "publishedMillis": 1796169600000,
+      "applyUrl": "https://teameverest.zohorecruit.com/jobs/Careers/403323000017780080/Junior-Analyst-Data-Process-Automation?source=CareerSite",
+      "field": "Data & Business Operations",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "logiology_software_tester_trainee_2026",
+      "role": "Software Tester Trainee",
+      "company": "Logiology",
+      "location": "Calicut, India",
+      "workMode": "Not specified",
+      "ctc": "₹8,000 per month stipend",
+      "batch": "Fresh graduates and students",
+      "skills": [
+        "Manual Testing",
+        "Automation Testing",
+        "Test Cases",
+        "SDLC",
+        "QA"
+      ],
+      "eligibility": "BCA/B.Sc. Computer Science/B.Tech or relevant degree; 0–1 years of experience",
+      "summary": "One-year software testing traineeship with QA mentorship, manual and automation testing exposure, and potential permanent employment.",
+      "publishedMillis": 1796169600000,
+      "applyUrl": "https://logiology.com/Career/job_Detail/yTTiWnXNghw8ozz4Iyrrtg%3D%3D",
+      "field": "Software Testing & QA",
+      "type": "Tech"
+    },
+    {
+      "id": "sambanova_compiler_engineer_intern_2026",
+      "role": "Compiler Engineer Intern",
+      "company": "SambaNova Systems",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Current students",
+      "skills": [
+        "Compilers",
+        "AI Infrastructure",
+        "Computer Science"
+      ],
+      "eligibility": "Students interested in compilers and AI systems; internship is 12 weeks",
+      "summary": "Twelve-week internship with the compiler team working on software for AI inference systems.",
+      "publishedMillis": 1796169600000,
+      "applyUrl": "https://sambanova.ai/company/careers/job-openings?gh_jid=6270729004",
+      "field": "AI Systems & Software Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "areteir_structured_data_intern_2026",
+      "role": "Intern - Structured Data Services",
+      "company": "Arete IR",
+      "location": "Hyderabad, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "2026/2027 Graduates",
+      "skills": [
+        "Advanced Excel",
+        "Power Query",
+        "Python",
+        "Data Analysis"
+      ],
+      "eligibility": "Bachelor's in CS, Maths, Statistics, Information Management or related; 0-2 years",
+      "summary": "Internship extracting and cleansing data from client documents using Excel for the Structured Data Services team.",
+      "publishedMillis": 1796169600000,
+      "applyUrl": "https://areteir.wd1.myworkdayjobs.com/en-US/Arete-Careers/job/Hyderabad-India/Intern---Structured-Data-Services_REQ-2026-1386",
+      "field": "Data & Analytics",
       "type": "Tech"
     },
     {
@@ -109,27 +445,6 @@
       "applyUrl": "https://cw.wd1.myworkdayjobs.com/en-US/External/job/Management-Trainee_R343422",
       "field": "Operations & Project Management",
       "type": "Non-Tech"
-    },
-    {
-      "id": "capgemini_ase_2026",
-      "role": "Associate Software Engineer",
-      "company": "Capgemini",
-      "location": "Noida / Pan India",
-      "workMode": "Hybrid",
-      "ctc": "Not disclosed",
-      "batch": "2025/2026 Graduates",
-      "skills": [
-        "Software Engineering",
-        "Application Development",
-        "Debugging",
-        "Team Collaboration"
-      ],
-      "eligibility": "Engineering / MCA / Computer Science fresh graduates",
-      "summary": "Analyze, develop, test, and maintain enterprise software applications under agile engineering teams.",
-      "publishedMillis": 1796169600000,
-      "applyUrl": "https://www.capgemini.com/in-en/jobs/536338-en_GB+sap_btp",
-      "field": "Tech & Engineering",
-      "type": "Tech"
     },
     {
       "id": "upstox_product_intern_cx",
@@ -219,28 +534,6 @@
       "type": "Tech"
     },
     {
-      "id": "team_everest_junior_analyst_2026",
-      "role": "Junior Analyst - Data Process & Automation",
-      "company": "Team Everest",
-      "location": "Chennai, India",
-      "workMode": "Onsite",
-      "ctc": "Not disclosed",
-      "batch": "Not specified",
-      "skills": [
-        "MS Excel",
-        "Data Analysis",
-        "Statistics",
-        "Reporting",
-        "Process Automation"
-      ],
-      "eligibility": "Freshers with 0–1 year of experience",
-      "summary": "Entry-level analyst role focused on data processing, reporting and automation support.",
-      "publishedMillis": 1796149800000,
-      "applyUrl": "https://teameverest.zohorecruit.com/jobs/Careers/403323000017780080/Junior-Analyst-Data-Process-Automation?source=CareerSite",
-      "field": "Data & Analytics",
-      "type": "Non-Tech"
-    },
-    {
       "id": "eov_qa_trainee_internship_2026",
       "role": "QA Trainee",
       "company": "EOV Digital",
@@ -284,51 +577,6 @@
       "publishedMillis": 1796149800000,
       "applyUrl": "https://eovdigital.keka.com/careers/jobdetails/169184",
       "field": "Design & UX",
-      "type": "Non-Tech"
-    },
-    {
-      "id": "logiology_software_tester_trainee_2026",
-      "role": "Software Tester Trainee",
-      "company": "Logiology",
-      "location": "Calicut, Kerala, India",
-      "workMode": "Not specified",
-      "ctc": "₹8,000/month stipend (listed)",
-      "batch": "Not specified",
-      "skills": [
-        "Manual Testing",
-        "Automation Testing",
-        "Test Cases",
-        "QA",
-        "Problem Solving"
-      ],
-      "eligibility": "0–1 year of experience; BCA, B.Sc. Computer Science, B.Tech or relevant degree",
-      "summary": "One-year software testing traineeship with hands-on QA projects, mentorship and potential conversion to a permanent role.",
-      "publishedMillis": 1796149800000,
-      "applyUrl": "https://logiology.com/Career/job_Detail/yTTiWnXNghw8ozz4Iyrrtg==",
-      "field": "Quality Assurance",
-      "type": "Tech"
-    },
-    {
-      "id": "amex_apprentice_product_analytics_2026",
-      "role": "Apprentice (Product & Analytics)",
-      "company": "American Express",
-      "location": "Gurugram, India",
-      "workMode": "Hybrid",
-      "ctc": "Not disclosed",
-      "batch": "Not specified",
-      "skills": [
-        "SQL",
-        "SAS",
-        "Hive",
-        "Excel",
-        "Analytics",
-        "Product Management"
-      ],
-      "eligibility": "Students and freshers; bachelor's degree in Engineering, Computer Science, Statistics, Econometrics, Mathematics or Operations Research",
-      "summary": "Product and analytics apprenticeship supporting product development, dashboards, user analytics, documentation and experimentation.",
-      "publishedMillis": 1796149800000,
-      "applyUrl": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017273",
-      "field": "Business & Analytics",
       "type": "Non-Tech"
     },
     {
@@ -422,6 +670,30 @@
       "publishedMillis": 1796149800000,
       "applyUrl": "https://accuknox.zohorecruit.in/jobs/Careers/88774000020799379/Solution-Engineer-Trainee?source=CareerSite",
       "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "synopsys_analog_mixed_signal_apprenticeship_2026",
+      "role": "Analog/Mixed-Signal Design Apprenticeship",
+      "company": "Synopsys",
+      "location": "Hyderabad, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Currently pursuing Master's; IIT/NIT enrollment required",
+      "skills": [
+        "Analog Design",
+        "VLSI",
+        "Microelectronics",
+        "PLL",
+        "VCO",
+        "ADC",
+        "SerDes"
+      ],
+      "eligibility": "Currently pursuing a Master's degree in VLSI/Microelectronics and enrolled in an IIT or NIT",
+      "summary": "12-month apprenticeship supporting analog and mixed-signal IP design, circuit simulation, debugging and design reviews.",
+      "publishedMillis": 1796083200000,
+      "applyUrl": "https://careers.synopsys.com/job/hyderabad/analog-mixed-signal-design-apprenticeship/44408/104077200160",
+      "field": "Electronics & Semiconductor Engineering",
       "type": "Tech"
     },
     {
@@ -557,6 +829,49 @@
       "type": "Non-Tech"
     },
     {
+      "id": "texas_instruments_validation_characterization_engineer_2026",
+      "role": "Validation/Characterization Engineer",
+      "company": "Texas Instruments",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Fresh graduates",
+      "skills": [
+        "Analog Testing",
+        "ATE",
+        "Validation",
+        "Electrical Engineering"
+      ],
+      "eligibility": "Freshers with 0–1 years of experience; electrical engineering background",
+      "summary": "Entry-level semiconductor product and test engineering role supporting analog validation, test techniques and product quality.",
+      "publishedMillis": 1795996800000,
+      "applyUrl": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020541",
+      "field": "Electronics & Semiconductor Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "rollsroyce_sw_testing_intern_2027",
+      "role": "Intern - Software Testing & Diagnostic 2027",
+      "company": "Rolls-Royce",
+      "location": "Pune, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "2026/2027 Graduates",
+      "skills": [
+        "Python",
+        "C",
+        "C++",
+        "CAN protocol",
+        "Test automation"
+      ],
+      "eligibility": "B.E/B.Tech/B.Sc in Electronics, Software Engineering or CS; apply by 5 Dec 2026",
+      "summary": "Six-month internship (Jan-Jun 2027) on ECU diagnostics testing, SIL/HIL setups and test benches.",
+      "publishedMillis": 1795996800000,
+      "applyUrl": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Software-Testing---Diagnostic--2027_JR6164136-1",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
       "id": "arm_ase_flow_dev_2026",
       "role": "Associate Software Engineer - Flow Development",
       "company": "Arm",
@@ -600,32 +915,6 @@
       "applyUrl": "https://teachmint.keka.com/careers/jobdetails/148732",
       "field": "Design & UX",
       "type": "Non-Tech"
-    },
-    {
-      "id": "synopsys_vlsi_apprenticeship_2026",
-      "role": "VLSI Digital Design and Verification Apprenticeship",
-      "company": "Synopsys",
-      "location": "Bengaluru, India",
-      "workMode": "Onsite",
-      "ctc": "Not disclosed",
-      "batch": "2025/2026 graduates",
-      "skills": [
-        "VLSI",
-        "Digital Design",
-        "RTL",
-        "Verilog",
-        "SystemVerilog",
-        "UVM",
-        "C",
-        "C++",
-        "Python"
-      ],
-      "eligibility": "Fresh B.E./B.Tech graduates from 2025 or 2026 in Electronics and Communication Engineering or a related field; not employed full-time",
-      "summary": "Twelve-month apprenticeship in VLSI front-end development, RTL design, verification and industry-standard chip protocols.",
-      "publishedMillis": 1795977000000,
-      "applyUrl": "https://careers.synopsys.com/job/bengaluru/vlsi-digital-design-and-verification-apprenticeship/44408/104025101536",
-      "field": "Semiconductor & Electronics",
-      "type": "Tech"
     },
     {
       "id": "raptee_backend_systems_intern_2026",
@@ -698,6 +987,28 @@
       "type": "Tech"
     },
     {
+      "id": "bofa_se_apprentice_2027",
+      "role": "Software Engineer - Apprentice",
+      "company": "Bank of America",
+      "location": "Gandhinagar / Hyderabad / Mumbai / Chennai / GIFT City, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "2027 Graduates",
+      "skills": [
+        "Java",
+        "C#/.NET",
+        "C++",
+        "Python",
+        "Agile"
+      ],
+      "eligibility": "2027 B.Tech/B.E (CS/IT/CE), 70% / 7 CGPA, no backlogs",
+      "summary": "Full-time apprentice role in Global Technology covering full-stack, SRE, AI/ML and cloud.",
+      "publishedMillis": 1795824000000,
+      "applyUrl": "https://careers.bankofamerica.com/en-us/job-detail/26043634/software-engineer-apprentice-multiple-locations",
+      "field": "Banking & Finance Technology",
+      "type": "Tech"
+    },
+    {
       "id": "piramal_pharma_trainee_2026",
       "role": "Production & Operations Trainee",
       "company": "Piramal Pharma Solutions",
@@ -739,47 +1050,6 @@
       "applyUrl": "https://unboxrobotics.keka.com/careers/jobdetails/138323",
       "field": "Legal & Compliance",
       "type": "Non-Tech"
-    },
-    {
-      "id": "rockwell_engineer_in_training_2026",
-      "role": "Engineer In Training",
-      "company": "Rockwell Automation",
-      "location": "Noida, India",
-      "workMode": "Not specified",
-      "ctc": "Not disclosed",
-      "batch": "2026 batch",
-      "skills": [
-        "Engineering",
-        "Technical Fundamentals",
-        "Problem Solving"
-      ],
-      "eligibility": "2026 batch freshers",
-      "summary": "Early-career Engineer In Training opportunity for 2026 graduates.",
-      "publishedMillis": 1795804200000,
-      "applyUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/India-New-Delhi-Noida/Engineer-In-Training_R26-8765",
-      "field": "Engineering",
-      "type": "Tech"
-    },
-    {
-      "id": "hitachi_vantara_it_infrastructure_admin_2026",
-      "role": "IT Infrastructure Systems Administrator",
-      "company": "Hitachi Vantara",
-      "location": "Hyderabad, India",
-      "workMode": "Not specified",
-      "ctc": "Not disclosed",
-      "batch": "2025/2026 batch",
-      "skills": [
-        "IT Infrastructure",
-        "Systems Administration",
-        "Troubleshooting",
-        "Networking"
-      ],
-      "eligibility": "2025 or 2026 batch freshers",
-      "summary": "Early-career IT infrastructure systems administration opening for eligible recent graduates.",
-      "publishedMillis": 1795804200000,
-      "applyUrl": "https://hitachi.wd1.myworkdayjobs.com/Hitachi/job/Hyderabad-Telangana-India/IT-Infrastructure-Systems-Administrator_R0150126",
-      "field": "IT Infrastructure",
-      "type": "Tech"
     },
     {
       "id": "michelin_support_engineer_trainee_pune_2026",
@@ -843,6 +1113,53 @@
       "applyUrl": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Hyderabad---Salarpuria/Audit-and-Assurance---Internal-Audit---Associate---CS---G_DB_010200-1",
       "field": "Finance & Accounting",
       "type": "Non-Tech"
+    },
+    {
+      "id": "canonical_graduate_software_engineer_2026",
+      "role": "Graduate Software Engineer, Open Source and Linux",
+      "company": "Canonical",
+      "location": "Remote, India eligible",
+      "workMode": "Remote",
+      "ctc": "Not disclosed",
+      "batch": "2026/2027 graduates",
+      "skills": [
+        "Python",
+        "Rust",
+        "C/C++",
+        "Golang",
+        "JavaScript",
+        "Java",
+        "Linux",
+        "Open Source"
+      ],
+      "eligibility": "First university degree completed or expected in 2026 or 2027; undergraduate degree in CS, business informatics, mathematics or another STEM discipline with programming courses",
+      "summary": "Graduate software engineering programme hiring 2026 and 2027 graduates for globally remote open-source and commercial software teams.",
+      "publishedMillis": 1795737600000,
+      "applyUrl": "https://job-boards.greenhouse.io/canonical/jobs/8379825",
+      "field": "Software Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "rubrik_ui_winter_intern_2027",
+      "role": "Software Engineer (UI) - Winter Intern",
+      "company": "Rubrik",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "2027 Graduates",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "GraphQL",
+        "HTML/CSS"
+      ],
+      "eligibility": "2027 graduates, Bachelor's/Master's in CS, min 8.0 CGPA, onsite Jan-May 2027",
+      "summary": "Winter internship with the Core UI Engineering team building high-performance interfaces.",
+      "publishedMillis": 1795737600000,
+      "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
+      "field": "Tech & Engineering",
+      "type": "Tech"
     },
     {
       "id": "ntt_data_grad_trainee_2026",
@@ -1016,27 +1333,6 @@
       "type": "Tech"
     },
     {
-      "id": "accenture_web_dev_na_2026",
-      "role": "Web Developer New Associate",
-      "company": "Accenture",
-      "location": "Mumbai, Maharashtra, India",
-      "workMode": "Onsite",
-      "ctc": "Not disclosed",
-      "batch": "2025/2026 Graduates",
-      "skills": [
-        "Web Application Development",
-        "Adobe Experience Manager (AEM)",
-        "HTML/CSS/JS",
-        "HTTP Services"
-      ],
-      "eligibility": "Any Graduation; 0-1 years experience",
-      "summary": "Develop and maintain web pages in Adobe Experience Manager and implement client-side and server-side web components.",
-      "publishedMillis": 1795651200000,
-      "applyUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01674391_en",
-      "field": "Tech & Engineering",
-      "type": "Tech"
-    },
-    {
       "id": "vodafone_executive_hr_ops",
       "role": "Executive_HR Ops",
       "company": "Vodafone Intelligent Solutions (VOIS)",
@@ -1186,27 +1482,28 @@
       "type": "Non-Tech"
     },
     {
-      "id": "amazon_sde_intern_jan2027",
-      "role": "Software Development Engineer Intern – Jan 2027 (6 Month)",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, India",
+      "id": "bhel_trainee_2026_adv02",
+      "role": "Engineer / Executive Trainee & Supervisor Trainee (415 posts)",
+      "company": "BHEL (Bharat Heavy Electricals Ltd)",
+      "location": "Across India",
       "workMode": "Onsite",
-      "ctc": "Competitive Stipend",
-      "batch": "2027 Students",
+      "ctc": "Not disclosed",
+      "batch": "Fresh Graduates / Diploma",
       "skills": [
-        "Java",
-        "Python",
-        "C++",
-        "Data Structures & Algorithms",
-        "Distributed Systems",
-        "AWS"
+        "Mechanical",
+        "Electrical",
+        "Electronics",
+        "Civil",
+        "IT/CS",
+        "HR",
+        "Finance"
       ],
-      "eligibility": "Students graduating in 2027 pursuing a Bachelor's or Master's degree in Computer Science, Computer Engineering, or related field",
-      "summary": "Design, develop, and ship scalable cloud-native services and distributed systems to production during a 22-24 week software engineering internship.",
+      "eligibility": "Engineering degree/diploma, MBA or CA per post; apply by 28 Dec 2026",
+      "summary": "PSU trainee recruitment (200 ET + 215 ST), CBT planned Jan 2027.",
       "publishedMillis": 1795564800000,
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10517894/software-development-engineer-intern-jan-2027-6-month-amazon-university-talent-acquisition",
-      "field": "Tech & Engineering",
-      "type": "Tech"
+      "applyUrl": "https://careers.bhel.in",
+      "field": "Core Engineering & PSU",
+      "type": "Non-Tech"
     },
     {
       "id": "amazon_sde1_intern_pan_india_2027",
@@ -3496,6 +3793,27 @@
       "type": "Non-Tech"
     },
     {
+      "id": "nlc_get_adv10_2026",
+      "role": "Graduate Executive Trainee (GATE 2025)",
+      "company": "NLC India Limited",
+      "location": "Across India",
+      "workMode": "Onsite",
+      "ctc": "50,000 - 1,60,000 per month (pay scale)",
+      "batch": "GATE 2025 qualified engineers",
+      "skills": [
+        "Mechanical",
+        "Electrical",
+        "Civil",
+        "Mining"
+      ],
+      "eligibility": "B.E/B.Tech in relevant discipline with valid GATE 2025 score; apply by 14 Dec 2026",
+      "summary": "143 GET posts via GATE score and interview under Advt. 10/2026.",
+      "publishedMillis": 1794528000000,
+      "applyUrl": "https://www.nlcindia.in",
+      "field": "Core Engineering & PSU",
+      "type": "Non-Tech"
+    },
+    {
       "id": "sap_ai_app_eng_assoc_blr_2026",
       "role": "AI Application Engineer Associate",
       "company": "SAP",
@@ -3566,137 +3884,749 @@
       "id": "accuknox_ai_security_trainee",
       "role": "AI Security Engineer Trainee",
       "company": "AccuKnox",
-      "location": "India (Remote / Hybrid - Bengaluru, Chennai, NCR, Pune)",
+      "location": "India (Remote / Hybrid options)",
       "workMode": "Remote",
-      "ctc": "Est. ₹6-12 LPA + ESOPs (trainee then confirmation)",
+      "ctc": "₹6–12 LPA (est.)",
       "batch": "2025/2026 Graduates",
       "skills": [
         "LLMs",
-        "AI agents",
+        "AI Agents",
         "Linux",
         "eBPF",
         "Go",
         "Kubernetes",
-        "Security",
-        "RAG"
+        "Security"
       ],
-      "eligibility": "New graduates 2025/2026 batch with track record of building projects (GitHub, OSS, hackathons)",
-      "summary": "6-month trainee role building AI security features for agents, LLMs, runtime protection and DLP. Ships production code.",
+      "eligibility": "New graduates 2025/2026 batch with strong projects (GitHub, open-source, hackathons)",
+      "summary": "6-month trainee role building AI security features (prompt injection detection, runtime protection, LLM security tools) with confirmation potential.",
       "publishedMillis": 0,
       "applyUrl": "https://accuknox.zohorecruit.in/jobs/Careers/88774000025584398/AI-Security-Engineer-Trainee?source=CareerSite",
       "field": "Tech & Engineering",
       "type": "Tech"
     },
     {
-      "id": "synopsys_vlsi_apprentice_blr2",
-      "role": "VLSI Digital Design & Verification Apprentice",
-      "company": "Synopsys",
-      "location": "Bengaluru, India",
-      "workMode": "Onsite",
-      "ctc": "Est. ₹25-35K/month",
-      "batch": "2025/2026 Students / Freshers",
-      "skills": [
-        "Verilog",
-        "SystemVerilog",
-        "UVM",
-        "C/C++",
-        "Digital design"
-      ],
-      "eligibility": "Students / 2025-2026 batch, 12 months apprenticeship",
-      "summary": "Hands-on VLSI design and verification apprenticeship.",
-      "publishedMillis": 0,
-      "applyUrl": "https://careers.synopsys.com/job/bengaluru/vlsi-digital-design-and-verification-apprenticeship/44408/104025101552",
-      "field": "Tech & Engineering",
-      "type": "Tech"
-    },
-    {
-      "id": "enveu_fullstack_intern_noida",
-      "role": "Full-Stack Developer Intern",
-      "company": "Enveu",
-      "location": "Noida, India",
-      "workMode": "Onsite",
-      "ctc": "Est. ₹10-20K/month",
-      "batch": "Students 2025/2026",
-      "skills": [
-        "Java",
-        "Spring Boot",
-        "Angular",
-        "MySQL",
-        "REST APIs",
-        "Git"
-      ],
-      "eligibility": "Students, 6 months internship",
-      "summary": "Full-stack development internship with modern web technologies.",
-      "publishedMillis": 0,
-      "applyUrl": "https://enveu.keka.com/careers/jobdetails/169958",
-      "field": "Tech & Engineering",
-      "type": "Tech"
-    },
-    {
-      "id": "fox_corp_intern_video_engineer",
-      "role": "Intern - Video Engineer",
-      "company": "FOX Corporation",
-      "location": "Bengaluru, India",
-      "workMode": "Onsite",
-      "ctc": "Est. ₹35-50K/month",
-      "batch": "2026 batch Students",
-      "skills": [
-        "Data Structures & Algorithms",
-        "Networking",
-        "Operating Systems",
-        "Git",
-        "HLS/DASH"
-      ],
-      "eligibility": "Students 2026 batch",
-      "summary": "Video engineering internship focused on streaming and related tech.",
-      "publishedMillis": 0,
-      "applyUrl": "https://fox.wd1.myworkdayjobs.com/Domestic/job/IND-KA-Bengaluru/Intern--Video-Engineer_R50034404",
-      "field": "Tech & Engineering",
-      "type": "Tech"
-    },
-    {
-      "id": "canonical_graduate_se_linux",
+      "id": "canonical_graduate_se",
       "role": "Graduate Software Engineer, Open Source and Linux",
       "company": "Canonical",
-      "location": "India (Remote)",
+      "location": "India (Remote / Worldwide)",
       "workMode": "Remote",
-      "ctc": "Est. ₹10-18 LPA",
-      "batch": "2026/2027 Freshers",
+      "ctc": "₹10–18 LPA (est.)",
+      "batch": "2026/2027 Graduates",
       "skills": [
         "Python",
         "Go",
         "Rust",
         "C/C++",
         "JavaScript",
-        "Linux"
+        "Linux",
+        "Ubuntu"
       ],
-      "eligibility": "2026/2027 batch freshers",
-      "summary": "Graduate role working on open source and Linux technologies.",
+      "eligibility": "Undergraduate STEM degree completing 2026 or 2027, strong academics, Linux experience",
+      "summary": "Full-time graduate role contributing to Ubuntu and open-source stack in distributed engineering teams.",
       "publishedMillis": 0,
       "applyUrl": "https://job-boards.greenhouse.io/canonical/jobs/8379825",
       "field": "Tech & Engineering",
       "type": "Tech"
     },
     {
-      "id": "american_express_analyst_data",
-      "role": "Analyst - Data Analytics",
+      "id": "synopsys_vlsi_apprenticeship",
+      "role": "VLSI Digital Design and Verification Apprenticeship",
+      "company": "Synopsys",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "₹25–40K/month (est. stipend)",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Verilog",
+        "SystemVerilog",
+        "UVM",
+        "Digital Design",
+        "C",
+        "Python"
+      ],
+      "eligibility": "BE/BTech in ECE/related, 2025/2026 batch, no full-time experience",
+      "summary": "12-month full-time apprenticeship in VLSI digital design and verification.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careers.synopsys.com/job/bengaluru/vlsi-digital-design-and-verification-apprenticeship/44408/104025101536",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "synopsys_vlsi_apprentice_2",
+      "role": "VLSI Digital Design & Verification Apprentice",
+      "company": "Synopsys",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "₹25–35K/month (est.)",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Verilog",
+        "SystemVerilog",
+        "UVM",
+        "C/C++",
+        "Digital Design"
+      ],
+      "eligibility": "Students / 2025/2026 batch freshers",
+      "summary": "12-month apprenticeship focused on digital design and verification.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careers.synopsys.com/job/bengaluru/vlsi-digital-design-and-verification-apprenticeship/44408/104025101552",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "fox_video_engineer_intern",
+      "role": "Intern - Video Engineer",
+      "company": "FOX Corporation",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "₹35–50K/month (est.)",
+      "batch": "2026 Students",
+      "skills": [
+        "DSA",
+        "Networking",
+        "Operating Systems",
+        "Git",
+        "HLS/DASH"
+      ],
+      "eligibility": "Students from 2026 batch",
+      "summary": "Video engineering internship involving streaming and related technologies.",
+      "publishedMillis": 0,
+      "applyUrl": "https://fox.wd1.myworkdayjobs.com/Domestic/job/IND-KA-Bengaluru/Intern--Video-Engineer_R50034404",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "hitachi_vantara_it_infra",
+      "role": "IT Infrastructure Systems Administrator",
+      "company": "Hitachi Vantara",
+      "location": "Hyderabad, India",
+      "workMode": "Onsite",
+      "ctc": "₹4–6 LPA (est.)",
+      "batch": "2025/2026 Graduates",
+      "skills": [
+        "Servers",
+        "Networking",
+        "Windows",
+        "Linux",
+        "Troubleshooting",
+        "ITIL"
+      ],
+      "eligibility": "2025/2026 batch freshers",
+      "summary": "Entry-level IT infrastructure systems administration role.",
+      "publishedMillis": 0,
+      "applyUrl": "https://hitachi.wd1.myworkdayjobs.com/Hitachi/job/Hyderabad-Telangana-India/IT-Infrastructure-Systems-Administrator_R0150126",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "rockwell_engineer_in_training",
+      "role": "Engineer In Training",
+      "company": "Rockwell Automation",
+      "location": "Noida, India",
+      "workMode": "Hybrid",
+      "ctc": "₹4–6 LPA (est.)",
+      "batch": "2026 Graduates",
+      "skills": [
+        "C",
+        "C++",
+        "Electronics",
+        "Industrial Automation",
+        "Programming Basics"
+      ],
+      "eligibility": "2026 batch freshers",
+      "summary": "Early careers engineering training program.",
+      "publishedMillis": 0,
+      "applyUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/India-New-Delhi-Noida/Engineer-In-Training_R26-8765",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "digitals_ai_genai_fresher",
+      "role": "Generative AI Engineer - Freshers 2026/27",
+      "company": "Digitals AI",
+      "location": "Hyderabad, India",
+      "workMode": "Hybrid",
+      "ctc": "₹4–8 LPA (est.)",
+      "batch": "2026/2027 Graduates",
+      "skills": [
+        "Python",
+        "LLMs",
+        "RAG",
+        "FastAPI",
+        "LangChain",
+        "AWS"
+      ],
+      "eligibility": "2026/2027 batch freshers",
+      "summary": "Generative AI engineering role for fresh graduates.",
+      "publishedMillis": 0,
+      "applyUrl": "https://apply.workable.com/digitals/j/DFC5FDEFE5/",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "qualityai_data_annotation",
+      "role": "Data Collection & Annotation Engineer",
+      "company": "QualityAI",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "₹3–5 LPA (est.)",
+      "batch": "Freshers (0–1 yrs)",
+      "skills": [
+        "Data Annotation",
+        "Windows",
+        "CVAT",
+        "Manual QA"
+      ],
+      "eligibility": "Freshers welcome (0–1 years)",
+      "summary": "Data collection and annotation engineering for AI/ML datasets.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careers.quality-ai.com/job/Bangalore-Data-Collection-&-Annotation-Engineer-560045/59591044/",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "smartdocs_early_careers",
+      "role": "Associate, Early Careers (Engineering)",
+      "company": "SmartDocs",
+      "location": "Hyderabad, India",
+      "workMode": "Not specified",
+      "ctc": "₹4–6 LPA (est.)",
+      "batch": "Freshers (0–2 yrs OK)",
+      "skills": [
+        "Java",
+        "AI coding agents"
+      ],
+      "eligibility": "Freshers / 0–2 years experience",
+      "summary": "Early careers associate engineering role.",
+      "publishedMillis": 0,
+      "applyUrl": "https://smartdocs.keka.com/careers/jobdetails/147725",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "reliance_jio_apprentice",
+      "role": "Apprentice Engineer",
+      "company": "Reliance Jio",
+      "location": "Mumbai, India",
+      "workMode": "Onsite",
+      "ctc": "₹2–4 LPA (est.)",
+      "batch": "Freshers (0–1 yrs)",
+      "skills": [
+        "Network maintenance",
+        "Troubleshooting",
+        "SLA handling"
+      ],
+      "eligibility": "Freshers (0–1 years)",
+      "summary": "Apprentice engineer role in network and field operations.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careers.jio.com/frmjobdescription.aspx?JBTITLE=F6A7E9jzq87iccHl+bfw3w==&jbID=2NnU/3F2taYTL1aaV8lMoQ==&funcCode=YhJgFShXD7ZjFGzP95lsOA==",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "qualcomm_agentic_dev",
+      "role": "Associate Agentic Application Developer",
+      "company": "Qualcomm",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "₹12–20 LPA (est.)",
+      "batch": "Freshers (0–2 yrs OK)",
+      "skills": [
+        "Python",
+        "LangGraph",
+        "MCP",
+        "RAG",
+        "Vector databases",
+        "Git"
+      ],
+      "eligibility": "Freshers / 0–2 years",
+      "summary": "Associate role building agentic AI applications.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careers.qualcomm.com/careers/job/446722449458",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "wipro_service_desk_l1",
+      "role": "Service Desk Analyst L1",
+      "company": "Wipro",
+      "location": "Kochi, India",
+      "workMode": "Onsite",
+      "ctc": "₹2.5–4 LPA (est.)",
+      "batch": "Entry level / Freshers",
+      "skills": [
+        "ITIL",
+        "ITSM tools",
+        "Troubleshooting",
+        "Customer service"
+      ],
+      "eligibility": "Entry-level candidates",
+      "summary": "L1 Service Desk Analyst supporting IT operations.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careers.wipro.com/job/SERVICE-DESK-ANALYST-L1/224215-en_US",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "wadhwani_ai_ml_engineer",
+      "role": "Associate ML Engineer",
+      "company": "Wadhwani AI",
+      "location": "New Delhi (Remote options)",
+      "workMode": "Remote",
+      "ctc": "₹8–15 LPA (est.)",
+      "batch": "Freshers (0–3 yrs OK)",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "NumPy",
+        "pandas",
+        "Speech/Vision ML"
+      ],
+      "eligibility": "Freshers / early career with ML projects",
+      "summary": "Associate Machine Learning Engineer role.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careers.kula.ai/wadhwani-ai/69246",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "accenture_web_developer",
+      "role": "Web Developer New Associate",
+      "company": "Accenture",
+      "location": "Mumbai, India",
+      "workMode": "Onsite / Hybrid",
+      "ctc": "Not disclosed",
+      "batch": "Freshers / 0–2 years",
+      "skills": [
+        "Web Development"
+      ],
+      "eligibility": "New Associate level, 0–2 years",
+      "summary": "Web Developer New Associate position (Job No. AIOC-S01674390).",
+      "publishedMillis": 0,
+      "applyUrl": "https://www.accenture.com/in-en/careers",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "capgemini_ase",
+      "role": "Associate Software Engineer",
+      "company": "Capgemini",
+      "location": "Noida, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "2021–26 Batch",
+      "skills": [
+        "Software Engineering"
+      ],
+      "eligibility": "2021–26 batch graduates",
+      "summary": "Associate Software Engineer off-campus drive.",
+      "publishedMillis": 0,
+      "applyUrl": "https://www.capgemini.com/in-en/careers/",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "siemens_trainee",
+      "role": "Trainee",
+      "company": "Siemens Technology and Services",
+      "location": "Bengaluru / Pune, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Freshers",
+      "skills": [
+        "Engineering"
+      ],
+      "eligibility": "Freshers",
+      "summary": "Trainee role at Siemens Technology and Services.",
+      "publishedMillis": 0,
+      "applyUrl": "https://jobs.siemens.com/",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "deloitte_services_support",
+      "role": "Services Support Associate I – US Payroll",
+      "company": "Deloitte",
+      "location": "India (check listing)",
+      "workMode": "Onsite / Hybrid",
+      "ctc": "Not disclosed",
+      "batch": "Freshers & 0–2 years",
+      "skills": [
+        "Payroll",
+        "Support",
+        "Operations"
+      ],
+      "eligibility": "Freshers and early-career (0–2 years)",
+      "summary": "Services Support Associate for US Payroll / Employee Offboarding.",
+      "publishedMillis": 0,
+      "applyUrl": "https://www2.deloitte.com/in/en/careers.html",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "ags_health_trainee",
+      "role": "Trainee Process Associate (AR Caller)",
+      "company": "AGS Health",
+      "location": "Chennai, India",
+      "workMode": "Onsite (Walk-in)",
+      "ctc": "Not disclosed",
+      "batch": "Graduate Freshers",
+      "skills": [
+        "AR Calling",
+        "Process",
+        "Communication"
+      ],
+      "eligibility": "Graduate freshers",
+      "summary": "Walk-in drive for Trainee Process Associate / AR Caller roles.",
+      "publishedMillis": 0,
+      "applyUrl": "https://job4freshers.co.in/category/walkin-jobs/",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "sutherland_banking_ops",
+      "role": "Banking Operations Associate",
+      "company": "Sutherland",
+      "location": "Chennai, India",
+      "workMode": "Onsite (Walk-in)",
+      "ctc": "Not disclosed",
+      "batch": "Freshers",
+      "skills": [
+        "Banking Operations",
+        "Process"
+      ],
+      "eligibility": "Freshers for Banking Operations",
+      "summary": "Walk-in drive for Banking Operations Associates.",
+      "publishedMillis": 0,
+      "applyUrl": "https://job4freshers.co.in/category/walkin-jobs/",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "tech_mahindra_voice_chat",
+      "role": "Voice and Chat Support",
+      "company": "Tech Mahindra",
+      "location": "Noida, India",
+      "workMode": "Onsite (Walk-in)",
+      "ctc": "Not disclosed",
+      "batch": "Freshers",
+      "skills": [
+        "Customer Support",
+        "Voice",
+        "Chat"
+      ],
+      "eligibility": "Freshers for international customer support",
+      "summary": "Walk-in drive for voice and chat support roles.",
+      "publishedMillis": 0,
+      "applyUrl": "https://job4freshers.co.in/category/walkin-jobs/",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "tech_mahindra_moderator",
+      "role": "Content Moderator",
+      "company": "Tech Mahindra",
+      "location": "Hyderabad, India",
+      "workMode": "Onsite (Walk-in)",
+      "ctc": "Not disclosed",
+      "batch": "Freshers only",
+      "skills": [
+        "Content Moderation",
+        "Communication"
+      ],
+      "eligibility": "Freshers only",
+      "summary": "Content Moderator walk-in drive (1–3 Dec 2026 window referenced).",
+      "publishedMillis": 0,
+      "applyUrl": "https://job4freshers.co.in/category/walkin-jobs/",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "pepsico_customer_exec",
+      "role": "Customer Executive",
+      "company": "PepsiCo",
+      "location": "Kolkata, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Freshers / Entry level",
+      "skills": [
+        "Customer Service",
+        "Sales Support"
+      ],
+      "eligibility": "Entry-level",
+      "summary": "Customer Executive role (recent posting).",
+      "publishedMillis": 0,
+      "applyUrl": "https://fresherify.com/fresher-jobs",
+      "field": "Sales & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "kotak_relationship_officer",
+      "role": "Relationship Officer - Digital Banking",
+      "company": "Kotak Mahindra Bank",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Freshers / Entry level",
+      "skills": [
+        "Digital Banking",
+        "Sales",
+        "Relationship Management"
+      ],
+      "eligibility": "Entry-level",
+      "summary": "Relationship Officer for Kotak 811 Digital Banking.",
+      "publishedMillis": 0,
+      "applyUrl": "https://fresherify.com/fresher-jobs",
+      "field": "Banking & Finance",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "accenture_hr_service",
+      "role": "HR Service Delivery Associate",
+      "company": "Accenture",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Freshers / Entry level",
+      "skills": [
+        "HR Operations",
+        "Service Delivery"
+      ],
+      "eligibility": "Entry-level",
+      "summary": "HR Service Delivery Associate role.",
+      "publishedMillis": 0,
+      "applyUrl": "https://www.accenture.com/in-en/careers",
+      "field": "HR & Operations",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "accenture_clinical_data",
+      "role": "Clinical Data Svs Associate",
+      "company": "Accenture",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Freshers / Entry level",
+      "skills": [
+        "Clinical Data",
+        "Data Services"
+      ],
+      "eligibility": "Entry-level",
+      "summary": "Clinical Data Services Associate role.",
+      "publishedMillis": 0,
+      "applyUrl": "https://www.accenture.com/in-en/careers",
+      "field": "Healthcare & Life Sciences",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "wells_fargo_data_mgmt",
+      "role": "Data Management Analyst",
+      "company": "Wells Fargo",
+      "location": "Hyderabad, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Freshers / Entry level",
+      "skills": [
+        "Data Management",
+        "Analytics"
+      ],
+      "eligibility": "Entry-level",
+      "summary": "Data Management Analyst role.",
+      "publishedMillis": 0,
+      "applyUrl": "https://fresherify.com/fresher-jobs",
+      "field": "Finance & Analytics",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "amazon_sde_intern_jan2027_10517894",
+      "role": "Software Development Engineer Intern – Jan 2027 (6 month)",
+      "company": "Amazon",
+      "location": "Bengaluru, India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "2027 Graduates",
+      "skills": [
+        "Java",
+        "Python",
+        "C++",
+        "Data Structures",
+        "Algorithms"
+      ],
+      "eligibility": "Students graduating in 2027 pursuing Bachelor's or above in CS/Engineering or related field",
+      "summary": "6-month software development engineering internship with project ownership and mentorship.",
+      "publishedMillis": 0,
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10517894/software-development-engineer-intern-jan-2027-6-month-amazon-university-talent-acquisition",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "amazon_sdei_intern_2027_10541345",
+      "role": "SDE I Intern – 2027 (6 months)",
+      "company": "Amazon",
+      "location": "Bengaluru, Chennai, Hyderabad, Delhi, Mumbai, Pune, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "2027 Graduates",
+      "skills": [
+        "C/C++",
+        "Python",
+        "Java",
+        "Distributed Systems",
+        "Algorithms"
+      ],
+      "eligibility": "Currently enrolled in Bachelor's or Master's in CS/Engineering or related field (2027 graduation)",
+      "summary": "6-month in-person SDE I internship across India locations working on scalable systems.",
+      "publishedMillis": 0,
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10541345/sde-i-intern-amazon-university-talent-acquisition",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "amazon_prog_analyst_intern_10498157",
+      "role": "Programmer Analyst 6M Intern",
+      "company": "Amazon",
+      "location": "Hyderabad, India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "Students / Recent Graduates",
+      "skills": [
+        "Data Structures",
+        "Algorithms",
+        "Problem Solving",
+        "AWS"
+      ],
+      "eligibility": "Enrolled in or completed a Bachelor's degree in CS, Engineering, or equivalent",
+      "summary": "6-month programmer analyst internship focusing on CS fundamentals and cloud tools.",
+      "publishedMillis": 0,
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10498157/programmer-analyst-6m-h1-intern-fy26",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "amazon_sysdev_intern_2027_10498161",
+      "role": "Systems Development Engineer Intern – 2027",
+      "company": "Amazon",
+      "location": "Bengaluru, Hyderabad, India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "2027 Graduates",
+      "skills": [
+        "Java",
+        "C/C++",
+        "Python",
+        "Operating Systems",
+        "Data Structures"
+      ],
+      "eligibility": "Bachelor's degree in CS/Engineering or related field at time of application",
+      "summary": "Systems development engineering internship focused on scalability, automation, and OS fundamentals.",
+      "publishedMillis": 0,
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10498161/systems-development-engineer-intern-2027",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "amazon_sde_intern_2027_10418355",
+      "role": "2027 Software Dev Engineer Intern (3 or 6 months)",
+      "company": "Amazon",
+      "location": "India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "2027 Graduates",
+      "skills": [
+        "C/C++",
+        "Python",
+        "Java",
+        "Algorithms",
+        "System Design"
+      ],
+      "eligibility": "Enrolled in Bachelor's degree or above in CS, Computer Engineering, or related fields",
+      "summary": "3- or 6-month software development engineering internship on customer-facing services.",
+      "publishedMillis": 0,
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10418355/2027-software-dev-engineer-intern",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "amex_apprentice_cs_26016676",
+      "role": "Apprentice – Customer Service",
       "company": "American Express",
       "location": "Gurugram, India",
       "workMode": "Hybrid",
-      "ctc": "Est. ₹8-14 LPA",
-      "batch": "Freshers / Early career",
+      "ctc": "Not disclosed",
+      "batch": "Recent Graduates / Freshers",
       "skills": [
-        "SQL",
-        "Power BI",
-        "Tableau",
-        "Excel",
-        "Business Intelligence"
+        "Customer Service",
+        "Communication",
+        "Multitasking",
+        "Compliance"
       ],
-      "eligibility": "See listing; suitable for recent graduates",
-      "summary": "Data analytics analyst role.",
+      "eligibility": "Bachelor's degree; no prior government apprenticeship program enrollment",
+      "summary": "Hybrid customer service apprenticeship supporting Card Member servicing and compliance.",
       "publishedMillis": 0,
-      "applyUrl": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016714",
-      "field": "Data & Analytics",
+      "applyUrl": "https://careers.americanexpress.com/en/sites/CX_1/job/26016676/?location=India&locationId=300000000228786&locationLevel=country&mode=locationutm_medium&utm_source=google",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "amex_apprentice_ops_26016056",
+      "role": "Apprentice – Operations / Customer Service",
+      "company": "American Express",
+      "location": "Gurugram, India",
+      "workMode": "Hybrid",
+      "ctc": "Not disclosed",
+      "batch": "Recent Graduates / Freshers",
+      "skills": [
+        "Client Servicing",
+        "Problem Resolution",
+        "Communication",
+        "Record Keeping"
+      ],
+      "eligibility": "Bachelor's degree; no prior government apprenticeship program enrollment",
+      "summary": "Hybrid operations and servicing apprenticeship handling client inquiries and account support.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careers.americanexpress.com/en/sites/CX_1/job/26016056/?location=india",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "amex_apprentice_recovery_26015439",
+      "role": "Apprentice – Account Servicing & Recovery",
+      "company": "American Express",
+      "location": "Gurugram, India",
+      "workMode": "Hybrid",
+      "ctc": "Not disclosed",
+      "batch": "Recent Graduates / Freshers",
+      "skills": [
+        "Negotiation",
+        "Analytical Skills",
+        "Microsoft Office",
+        "English Communication"
+      ],
+      "eligibility": "Bachelor's degree; comfortable with night shift window; no prior government apprenticeship",
+      "summary": "Hybrid account portfolio and servicing apprenticeship focused on customer resolution.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careers.americanexpress.com/en/sites/CX_1/job/26015439/?location=india",
+      "field": "Finance & Operations",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "microsoft_univ_intern_india",
+      "role": "University Interns & Explore Interns (India)",
+      "company": "Microsoft",
+      "location": "India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "Pre-final / Early-year Students",
+      "skills": [
+        "Software Engineering",
+        "STEM Fundamentals",
+        "Problem Solving"
+      ],
+      "eligibility": "Enrolled in STEM, Management, or relevant degree; see program eligibility page for year rules",
+      "summary": "University and Explore internship programs for students in India.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careers.microsoft.com/v2/global/en/internship_eligibility",
+      "field": "Tech & Engineering",
       "type": "Tech"
     },
     {
@@ -3720,29 +4650,6 @@
       "summary": "AI-focused internship with walk-in opportunity.",
       "publishedMillis": 0,
       "applyUrl": "https://zycus.talismatic.com/jobs/JWKJPGLZA",
-      "field": "Tech & Engineering",
-      "type": "Tech"
-    },
-    {
-      "id": "digitals_ai_genai_engineer_fresher",
-      "role": "Generative AI Engineer - Freshers 2026/27",
-      "company": "Digitals AI",
-      "location": "Hyderabad, India",
-      "workMode": "Hybrid",
-      "ctc": "Est. ₹4-8 LPA",
-      "batch": "2026/2027 Freshers",
-      "skills": [
-        "Python",
-        "LLMs",
-        "RAG",
-        "FastAPI",
-        "LangChain",
-        "AWS"
-      ],
-      "eligibility": "2026/2027 batch freshers",
-      "summary": "Generative AI engineer role for freshers.",
-      "publishedMillis": 0,
-      "applyUrl": "https://apply.workable.com/digitals/j/DFC5FDEFE5/",
       "field": "Tech & Engineering",
       "type": "Tech"
     },
@@ -4681,24 +5588,6 @@
       "type": "Tech"
     },
     {
-      "id": "hcltech_campus_beginner_2024_26",
-      "role": "Campus-Beginner",
-      "company": "HCLTech",
-      "location": "Lucknow",
-      "workMode": "Onsite",
-      "ctc": "Not disclosed",
-      "batch": "2024–26",
-      "skills": [
-        "IT fundamentals"
-      ],
-      "eligibility": "Matching batch",
-      "summary": "Campus beginner / entry-level hiring.",
-      "publishedMillis": 0,
-      "applyUrl": "https://www.hcltech.com/careers",
-      "field": "Tech & Engineering",
-      "type": "Tech"
-    },
-    {
       "id": "barclays_network_engineering_core_2024_26",
       "role": "Network Engineering CORE",
       "company": "Barclays",
@@ -4970,28 +5859,6 @@
       "type": "Tech"
     },
     {
-      "id": "innovaccer_product_design_intern_2026",
-      "role": "Product Design Intern",
-      "company": "Innovaccer",
-      "location": "Noida, Uttar Pradesh, India",
-      "workMode": "Onsite",
-      "ctc": "Not disclosed",
-      "batch": "2026/2027 Students & Freshers",
-      "skills": [
-        "UI/UX Design",
-        "Figma",
-        "Wireframing",
-        "Prototyping",
-        "User Research"
-      ],
-      "eligibility": "Design/Engineering students or fresh graduates with a strong product design portfolio",
-      "summary": "Collaborate with product managers and engineers to design intuitive healthcare analytics interfaces and workflows.",
-      "publishedMillis": 1796256000000,
-      "applyUrl": "https://hiredoor.in/blog/new-internships-added-today-3-dec-2026",
-      "field": "Design & Product",
-      "type": "Tech"
-    },
-    {
       "id": "tracelink_pm_intern_2026",
       "role": "Product Manager Intern",
       "company": "TraceLink",
@@ -5089,6 +5956,47 @@
       "applyUrl": "https://www.talentd.in/jobs/hcltech-lucknow-hiring-intern-internship-opportunity",
       "field": "Tech & Engineering",
       "type": "Tech"
+    },
+    {
+      "id": "richpanel_full_stack_developer_intern_2026",
+      "role": "Full Stack Developer Intern",
+      "company": "Richpanel",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "₹6–8 LPA annualized pay range stated by employer",
+      "batch": "Students and recent graduates",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "Node.js",
+        "React",
+        "Vue.js",
+        "MongoDB",
+        "SQL",
+        "Git"
+      ],
+      "eligibility": "Students and recent graduates; prior full-time work experience not required; must commit to a three-month internship and be able to join immediately",
+      "summary": "Three-month full-stack internship working on frontend components, backend APIs, databases and integrations; possible full-time conversion.",
+      "publishedMillis": 1796169600000,
+      "applyUrl": "https://www.linkedin.com/jobs/view/full-stack-developer-intern-at-richpanel-4496762236",
+      "field": "Software Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "apptad_inc_finance_intern",
+      "role": "Finance Intern",
+      "company": "Apptad, Inc.",
+      "location": "Ranchi, Jharkhand, India",
+      "workMode": "Not specified",
+      "ctc": "Competitive",
+      "batch": "0 - 1 year",
+      "skills": [],
+      "eligibility": "0 - 1 year",
+      "summary": "Suitable for B.Com/M.Com/MBA (Finance) freshers. Involves Tally, GST, and accounting tasks.",
+      "publishedMillis": 1796169600000,
+      "applyUrl": "https://jobs.accaglobal.com/job/14300821/finance-intern/",
+      "field": "",
+      "type": "Internship"
     },
     {
       "id": "db_transformation_data_intern",
@@ -5282,24 +6190,6 @@
       "type": "Non-Tech"
     },
     {
-      "id": "convin_backend_intern",
-      "role": "Backend Intern",
-      "company": "Convin",
-      "location": "Bengaluru, India",
-      "workMode": "Onsite",
-      "ctc": "INR 15,000 / month",
-      "batch": "Students",
-      "skills": [
-        "Backend"
-      ],
-      "eligibility": "Students; apply by 31 Dec 2026",
-      "summary": "Backend engineering internship.",
-      "publishedMillis": 1796169600000,
-      "applyUrl": "https://hiringdrives.com/jobs/backend-intern-at-convin-bengaluru/",
-      "field": "Tech & Engineering",
-      "type": "Tech"
-    },
-    {
       "id": "cepheid_swe_intern",
       "role": "Software Engineering Intern",
       "company": "Cepheid",
@@ -5333,30 +6223,6 @@
       "publishedMillis": 1796169600000,
       "applyUrl": "https://hiringdrives.com/jobs/intern-at-rolls-royce-bengaluru-pune-freshers/",
       "field": "Tech & Engineering",
-      "type": "Tech"
-    },
-    {
-      "id": "richpanel_full_stack_developer_intern_2026",
-      "role": "Full Stack Developer Intern",
-      "company": "Richpanel",
-      "location": "Bengaluru, India",
-      "workMode": "Onsite",
-      "ctc": "₹6–8 LPA annualised base pay range shown by employer",
-      "batch": "Students and recent graduates",
-      "skills": [
-        "JavaScript",
-        "TypeScript",
-        "Node.js",
-        "React",
-        "Vue.js",
-        "MongoDB",
-        "APIs"
-      ],
-      "eligibility": "Students and recent graduates; prior full-time work experience not required; able to commit to a three-month internship",
-      "summary": "Three-month full-stack engineering internship building frontend components, backend APIs, integrations and product features; potential full-time conversion.",
-      "publishedMillis": 1796149800000,
-      "applyUrl": "https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-richpanel-4496762236",
-      "field": "Software Engineering",
       "type": "Tech"
     },
     {
@@ -5569,23 +6435,233 @@
       "type": "Tech"
     },
     {
+      "id": "convin_backend_intern",
+      "role": "Backend Intern",
+      "company": "Convin",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "2026–27 Students",
+      "skills": [
+        "Backend Development"
+      ],
+      "eligibility": "0–1 years / Students batch 2026–27",
+      "summary": "Backend engineering internship.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careersat.tech/jobs/convin-backend-intern",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "amazon_ds_intern",
+      "role": "Data Scientist I 6M Intern",
+      "company": "Amazon",
+      "location": "Hyderabad, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Students / Early career",
+      "skills": [
+        "Data Science",
+        "Machine Learning"
+      ],
+      "eligibility": "Internship eligible candidates",
+      "summary": "6-month Data Scientist internship.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careersat.tech/jobs/amazon-data-scientist-i-6m-intern",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "delta_minds_data_analyst_intern_1817655",
+      "role": "Data Analyst Internship (SQL, Power BI, Tableau & Excel)",
+      "company": "Delta Minds Research",
+      "location": "Remote, India",
+      "workMode": "Remote",
+      "ctc": "Unpaid",
+      "batch": "Undergraduate / Engineering / Management / Arts & Science Students",
+      "skills": [
+        "SQL",
+        "Power BI",
+        "Tableau",
+        "Excel",
+        "Data Cleaning"
+      ],
+      "eligibility": "Open to undergraduate, engineering, management, and general degree students",
+      "summary": "1-month remote data analytics internship involving SQL queries and Power BI dashboard creation.",
+      "publishedMillis": 0,
+      "applyUrl": "https://unstop.com/internships/data-analyst-internship-sql-power-bi-tableau-excel-delta-mind-research-1817655",
+      "field": "Data & Analytics",
+      "type": "Tech"
+    },
+    {
+      "id": "myinternships_ca_article_delhi",
+      "role": "CA Articled Trainee Intern",
+      "company": "SKAA & Associates",
+      "location": "Delhi NCR, India",
+      "workMode": "Onsite",
+      "ctc": "₹15,000/month",
+      "batch": "CA Articleship Aspirants",
+      "skills": [
+        "Advanced Excel",
+        "Accounting",
+        "Tally"
+      ],
+      "eligibility": "CA students eligible for 24-month articleship training",
+      "summary": "24-month in-office CA articleship training role in Delhi NCR.",
+      "publishedMillis": 0,
+      "applyUrl": "https://myinternships.in/",
+      "field": "Finance & Accounting",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "myinternships_operations_intern_ahmedabad",
+      "role": "Operations Intern",
+      "company": "FitFormance",
+      "location": "Ahmedabad, India",
+      "workMode": "Onsite",
+      "ctc": "₹8,000/month",
+      "batch": "Students / Freshers",
+      "skills": [
+        "MS Excel",
+        "Communication",
+        "Process Management"
+      ],
+      "eligibility": "Students and freshers looking for a 3-month operations internship",
+      "summary": "3-month in-office operations internship in Ahmedabad.",
+      "publishedMillis": 0,
+      "applyUrl": "https://myinternships.in/",
+      "field": "Operations & Customer Support",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "hiredoor_nontech_internships_hub",
+      "role": "Sales, Marketing, Finance, HR & Operations Internships",
+      "company": "Multiple Verified Employers",
+      "location": "Pan India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "Freshers / 2026-2028 Batches",
+      "skills": [
+        "Sales",
+        "Marketing",
+        "Finance",
+        "HR",
+        "Operations"
+      ],
+      "eligibility": "Freshers and college students across non-technical streams",
+      "summary": "Curated directory of entry-level internships across business, operations, and corporate functions.",
+      "publishedMillis": 0,
+      "applyUrl": "https://hiredoor.in/non-tech/jobs/internships",
+      "field": "Business, Sales & Marketing",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "naukri_fresher_swe_hub",
+      "role": "Fresher Software Engineering & Intern Openings",
+      "company": "Multiple Employers",
+      "location": "Pan India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "Freshers / Recent Graduates",
+      "skills": [
+        "Software Engineering",
+        "Programming",
+        "Testing"
+      ],
+      "eligibility": "Entry-level software engineering candidates and freshers",
+      "summary": "Aggregated fresher software engineering listings across Indian tech hubs.",
+      "publishedMillis": 0,
+      "applyUrl": "https://www.naukri.com/fresher-software-engineering-jobs",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
       "id": "homepick_automation_intern",
       "role": "Automation Intern",
       "company": "Home Pick",
-      "location": "Remote India",
+      "location": "Remote, India",
       "workMode": "Remote",
       "ctc": "Not disclosed",
       "batch": "Students/Freshers",
       "skills": [
         "Automation",
-        "APIs",
-        "Python"
+        "AI",
+        "Python",
+        "APIs"
       ],
-      "eligibility": "Students or freshers",
+      "eligibility": "Students or freshers with basic automation/AI knowledge",
       "summary": "Automation and AI workflow internship.",
       "publishedMillis": 0,
       "applyUrl": "https://in.linkedin.com/jobs/view/automation-intern-india-remote-at-home-pick-4494712063",
-      "field": "Technology",
+      "field": "Tech & Engineering",
+      "type": "Internship"
+    },
+    {
+      "id": "analystsurf_sales_intern",
+      "role": "Sales Intern",
+      "company": "Analystsurf",
+      "location": "Remote/Delhi, India",
+      "workMode": "Remote",
+      "ctc": "Unpaid",
+      "batch": "Students/Freshers",
+      "skills": [
+        "Sales",
+        "Lead Generation",
+        "LinkedIn"
+      ],
+      "eligibility": "Students and freshers",
+      "summary": "Sales internship for students and freshers.",
+      "publishedMillis": 0,
+      "applyUrl": "https://in.linkedin.com/jobs/view/sales-intern-%E2%80%93-students-freshers-no-experience-needed-at-analystsurf-4492624570",
+      "field": "Sales & Business Development",
+      "type": "Internship"
+    },
+    {
+      "id": "internnova_artificial_intelligence_intern",
+      "role": "Artificial Intelligence Intern",
+      "company": "InternNova",
+      "location": "Pan India (Remote)",
+      "workMode": "Remote",
+      "ctc": "Unpaid",
+      "batch": "Fresher / Student",
+      "skills": [],
+      "eligibility": "Fresher / Student",
+      "summary": "1-month virtual internship focused on AI/ML with Python. Verified by MSME/Govt.",
+      "publishedMillis": 0,
+      "applyUrl": "https://internship.aicte-india.org/internships/1-INTERNSHIP_17937357896aea3c6d8a9a8",
+      "field": "",
+      "type": "Internship"
+    },
+    {
+      "id": "arnitainfotech_internship_in_embedded_research_aiml_web_deve",
+      "role": "Internship in Embedded, Research, AIML, Web-development and PLC automation",
+      "company": "ArnitaInfotech",
+      "location": "Pune, Maharashtra, India",
+      "workMode": "Onsite",
+      "ctc": "Unpaid",
+      "batch": "Student / Fresher",
+      "skills": [],
+      "eligibility": "Student / Fresher",
+      "summary": "Onsite 1-month internship for B.Tech/B.E. students. Verified by MSME/Govt.",
+      "publishedMillis": 0,
+      "applyUrl": "https://internship.aicte-india.org/internships/1-INTERNSHIP_17950631846afe7d9021096",
+      "field": "",
+      "type": "Internship"
+    },
+    {
+      "id": "pincodedweb_technology_hr_intern_talent_acquisition_human_re",
+      "role": "HR Intern – Talent Acquisition & Human Resource Management",
+      "company": "PINCODEDWEB TECHNOLOGY",
+      "location": "Pan India (Remote)",
+      "workMode": "Remote",
+      "ctc": "Unpaid (first 3 months), performance-based later",
+      "batch": "Fresher / Student",
+      "skills": [],
+      "eligibility": "Fresher / Student",
+      "summary": "6-month virtual internship for BBA, BA, BCOM, MBA students. Verified by MSME/Govt.",
+      "publishedMillis": 0,
+      "applyUrl": "https://internship.aicte-india.org/internships/1-INTERNSHIP_17949925926afd69d04677c",
+      "field": "",
       "type": "Internship"
     },
     {
@@ -5649,26 +6725,6 @@
       "type": "Tech"
     },
     {
-      "id": "rubrik_se_ui_winter_intern",
-      "role": "Software Engineer (UI) - Winter Intern",
-      "company": "Rubrik",
-      "location": "Bengaluru, India",
-      "workMode": "Onsite",
-      "ctc": "Not disclosed",
-      "batch": "2027 / Students",
-      "skills": [
-        "TypeScript",
-        "React",
-        "GraphQL"
-      ],
-      "eligibility": "Students for winter internship",
-      "summary": "UI-focused software engineering winter internship.",
-      "publishedMillis": 0,
-      "applyUrl": "https://rezifi.com/jobs/rubrik/software-engineer-ui-winter-intern-bengaluru-6nzs49br",
-      "field": "Tech & Engineering",
-      "type": "Tech"
-    },
-    {
       "id": "wayground_se_intern",
       "role": "Software Engineer, Intern",
       "company": "Wayground",
@@ -5720,44 +6776,6 @@
       "publishedMillis": 0,
       "applyUrl": "https://careersat.tech/jobs/johnson-controls-it-intern",
       "field": "Tech & Engineering",
-      "type": "Tech"
-    },
-    {
-      "id": "rolls_royce_software_testing_intern",
-      "role": "Intern - Software Testing & Diagnostic - 2027",
-      "company": "Rolls-Royce",
-      "location": "Pune, India",
-      "workMode": "Onsite",
-      "ctc": "Not disclosed",
-      "batch": "2026-27 Students",
-      "skills": [
-        "Software Testing",
-        "Diagnostics"
-      ],
-      "eligibility": "Students 2026-27",
-      "summary": "Software testing and diagnostic internship.",
-      "publishedMillis": 0,
-      "applyUrl": "https://careersat.tech/jobs/rolls-royce-intern-software-testing-and-diagnostic-2027",
-      "field": "Tech & Engineering",
-      "type": "Tech"
-    },
-    {
-      "id": "amazon_data_scientist_intern",
-      "role": "Data Scientist I 6M Intern",
-      "company": "Amazon",
-      "location": "Hyderabad, India",
-      "workMode": "Onsite",
-      "ctc": "Not disclosed",
-      "batch": "2026-27 Students",
-      "skills": [
-        "Data Science",
-        "Machine Learning"
-      ],
-      "eligibility": "Students 2026-27",
-      "summary": "6-month Data Scientist internship.",
-      "publishedMillis": 0,
-      "applyUrl": "https://careersat.tech/jobs/amazon-data-scientist-i-6m-intern",
-      "field": "Data & Analytics",
       "type": "Tech"
     },
     {
@@ -6797,6 +7815,38 @@
       "type": "Tech"
     },
     {
+      "id": "grey_matter_resources_associate_operations",
+      "role": "Associate Operations",
+      "company": "Grey Matter Resources",
+      "location": "Bengaluru / Coimbatore, India",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "0 - 2 years",
+      "skills": [],
+      "eligibility": "0 - 2 years",
+      "summary": "Freshers can apply. Involves warehouse logistics, barcode scanning, and documentation. 12th pass minimum.",
+      "publishedMillis": 1796083200000,
+      "applyUrl": "https://www.naukri.com/job-listings-associate-operations-grey-matter-resources-coimbatore-bengaluru-0-to-2-years-021226013318",
+      "field": "",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "sagility_non_voice_customer_service_executive",
+      "role": "Non Voice Customer Service Executive",
+      "company": "Sagility",
+      "location": "Chennai, India",
+      "workMode": "Not specified",
+      "ctc": "₹14,000 per month (Take-home)",
+      "batch": "0 - 1 year (2025 & 2026 Pass outs)",
+      "skills": [],
+      "eligibility": "0 - 1 year (2025 & 2026 Pass outs)",
+      "summary": "For fresh graduates (BCom, BBA, B.Sc, BA, BCA). International non-voice process (chat/email).",
+      "publishedMillis": 1796083200000,
+      "applyUrl": "https://www.naukri.com/job-listings-non-voice-customer-service-executive-sagility-chennai-0-to-1-years-251126025369",
+      "field": "",
+      "type": "Non-Tech"
+    },
+    {
       "id": "genpact_domain_analytics_gurugram",
       "role": "Domain Analytics Analyst",
       "company": "Genpact",
@@ -6903,6 +7953,22 @@
       "type": "Non-Tech"
     },
     {
+      "id": "sagility_international_voice_process_executive",
+      "role": "International Voice Process Executive",
+      "company": "Sagility",
+      "location": "Hyderabad, India",
+      "workMode": "Walk-in / Onsite",
+      "ctc": "₹2.25 - ₹3.25 Lacs P.A",
+      "batch": "0 - 1 year (2024-2026 Pass outs)",
+      "skills": [],
+      "eligibility": "0 - 1 year (2024-2026 Pass outs)",
+      "summary": "Walk-in drive. Open to BCom, BSc, BBA, BA, Pharma freshers. US healthcare process.",
+      "publishedMillis": 1795996800000,
+      "applyUrl": "https://www.naukri.com/job-listings-international-voice-process-executive-sagility-hyderabad-0-to-1-years-011226016703",
+      "field": "",
+      "type": "Non-Tech"
+    },
+    {
       "id": "gbu_project_associate_i_pharmacogenomics_2026",
       "role": "Project Associate-I - Pharmacogenomics / Bioinformatics",
       "company": "Gujarat Biotechnology University",
@@ -7003,25 +8069,6 @@
       "publishedMillis": 1795586846000,
       "applyUrl": "https://in.linkedin.com/jobs/view/hcl-tech-walk-in-fresher-noida-28-nov-2026-at-hcltech-4494644456",
       "field": "Customer Support",
-      "type": "Non-Tech"
-    },
-    {
-      "id": "indiamart_sales_exec_mumbai",
-      "role": "Sales Executive",
-      "company": "IndiaMART",
-      "location": "Mumbai",
-      "workMode": "Field",
-      "ctc": "Not disclosed",
-      "batch": "MBA Marketing Freshers 2026",
-      "skills": [
-        "Sales",
-        "Lead Generation"
-      ],
-      "eligibility": "MBA Marketing Freshers",
-      "summary": "Fresher sales role.",
-      "publishedMillis": 1795564800000,
-      "applyUrl": "https://in.jobrapido.com/jobpreview/4194093530496368640",
-      "field": "Sales",
       "type": "Non-Tech"
     },
     {
@@ -7409,6 +8456,22 @@
       "type": "Non-Tech"
     },
     {
+      "id": "indiamart_sales_trainee",
+      "role": "Sales Trainee",
+      "company": "IndiaMART",
+      "location": "Coimbatore / Madurai, India",
+      "workMode": "Not specified",
+      "ctc": "₹3 Lacs P.A",
+      "batch": "0 years (UG 2026 freshers)",
+      "skills": [],
+      "eligibility": "0 years (UG 2026 freshers)",
+      "summary": "Open to 2026 graduates. Role involves lead generation, client meetings, and B2B sales.",
+      "publishedMillis": 1794960000000,
+      "applyUrl": "https://www.naukri.com/job-listings-sales-trainee-indiamart-madurai-coimbatore-0-to-0-years-191126027475",
+      "field": "",
+      "type": "Non-Tech"
+    },
+    {
       "id": "wipro_analyst_l1_chennai",
       "role": "Analyst L1",
       "company": "Wipro Limited",
@@ -7568,6 +8631,22 @@
       "applyUrl": "https://in.jobrapido.com/jobpreview/9093058091603197952?utm_source=bingjobs",
       "field": "Energy",
       "type": "Tech"
+    },
+    {
+      "id": "deep_tech_startup_via_indeed_management_trainee_program_mtp_",
+      "role": "Management Trainee Program (MTP) - HR",
+      "company": "Deep-tech Startup (via Indeed)",
+      "location": "Bengaluru, Karnataka, India",
+      "workMode": "Not specified",
+      "ctc": "₹25,000 - ₹40,000 fixed + incentives per month (based on degree)",
+      "batch": "0 - 1 year",
+      "skills": [],
+      "eligibility": "0 - 1 year",
+      "summary": "12-month program for fresh graduates with HR background; requires CGPA above 7.0.",
+      "publishedMillis": 1793750400000,
+      "applyUrl": "https://in.indeed.com/viewjob?jk=d373ed136c60a767",
+      "field": "",
+      "type": "Non-Tech"
     },
     {
       "id": "techmahindra_mapping",
@@ -10655,6 +11734,239 @@
       "type": "Tech"
     },
     {
+      "id": "kpit_se_2026",
+      "role": "Software Engineer (Batch 2026)",
+      "company": "KPIT Technologies",
+      "location": "Pune / Bangalore, India",
+      "workMode": "Onsite",
+      "ctc": "₹9–16 LPA",
+      "batch": "2026 Graduates",
+      "skills": [
+        "Software Engineering",
+        "Cloud (AWS/GCP/Azure/K8s)",
+        "Web Development"
+      ],
+      "eligibility": "2026 batch BTech/MTech, 70% throughout, no backlogs, not applied to KPIT in last 6 months",
+      "summary": "Full-time Software Engineer roles focused on Vehicle Simulation/Digital Twin and Cloud Simulation Platform for 2026 graduates.",
+      "publishedMillis": 0,
+      "applyUrl": "https://app.joinsuperset.com/join/#/signup/student/jobprofiles/19518a03-55bd-454d-89af-f15ec07623fb",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "openai_applied_ai",
+      "role": "Applied AI Engineer",
+      "company": "OpenAI",
+      "location": "Delhi / Mumbai / Bengaluru (Hybrid)",
+      "workMode": "Hybrid",
+      "ctc": "Not disclosed",
+      "batch": "2024–26 Graduates",
+      "skills": [
+        "AI",
+        "Applied Machine Learning"
+      ],
+      "eligibility": "Recent graduates / early career",
+      "summary": "Applied AI Engineer role (batch 2024–26).",
+      "publishedMillis": 0,
+      "applyUrl": "https://careersat.tech/jobs/openai-applied-ai-engineer",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "amazon_sde_i_university",
+      "role": "Software Dev Engineer I (University Talent Acquisition)",
+      "company": "Amazon",
+      "location": "Bengaluru / Hyderabad / Chennai + others",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Recent graduates / University hires",
+      "skills": [
+        "Software Development"
+      ],
+      "eligibility": "University / early career",
+      "summary": "Software Development Engineer I via Amazon University Talent Acquisition.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careersat.tech/jobs/amazon-software-dev-engineer-i-amazon-university-talent-acquisition",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "hcltech_campus_beginner",
+      "role": "Campus-Beginner",
+      "company": "HCLTech",
+      "location": "Lucknow, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Campus / Freshers",
+      "skills": [
+        "IT Services"
+      ],
+      "eligibility": "Campus freshers",
+      "summary": "Campus beginner / fresher role at HCLTech.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careersat.tech/jobs/hcltech-campus-beginner",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "ntt_data_associate_sde",
+      "role": "Associate Software Development Engineer",
+      "company": "NTT DATA",
+      "location": "Hyderabad, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "Freshers / Early career",
+      "skills": [
+        "Software Development"
+      ],
+      "eligibility": "Associate / entry-level",
+      "summary": "Associate Software Development Engineer role.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careersat.tech/jobs/ntt-data-associate-software-development-engineer",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "zycus_graduate_solution",
+      "role": "Graduate Solution Consultant",
+      "company": "Zycus",
+      "location": "India (check listing)",
+      "workMode": "Not specified",
+      "ctc": "Not disclosed",
+      "batch": "Graduates",
+      "skills": [
+        "Solution Consulting"
+      ],
+      "eligibility": "Graduates / Freshers",
+      "summary": "Graduate Solution Consultant role.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careersat.tech/jobs/zycus-graduate-solution-consultant",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "american_express_data_analytics",
+      "role": "Analyst - Data Analytics",
+      "company": "American Express",
+      "location": "Gurugram, India",
+      "workMode": "Hybrid",
+      "ctc": "₹8–14 LPA (est.)",
+      "batch": "Early career / Graduates",
+      "skills": [
+        "SQL",
+        "Power BI",
+        "Tableau",
+        "Excel",
+        "Business Intelligence"
+      ],
+      "eligibility": "See listing (early careers focused)",
+      "summary": "Data Analytics Analyst role.",
+      "publishedMillis": 0,
+      "applyUrl": "https://hirastra.com/jobs/american-express-analyst-data-analytics",
+      "field": "Finance & Analytics",
+      "type": "Non-Tech"
+    },
+    {
+      "id": "deutsche_bank_qa",
+      "role": "QA Engineer / SAP CML Test Engineer",
+      "company": "Deutsche Bank",
+      "location": "Pune, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "2024–26 / Early career",
+      "skills": [
+        "QA",
+        "Testing",
+        "SAP"
+      ],
+      "eligibility": "Batch 2024–26 / Freshers-friendly",
+      "summary": "QA and Test Engineer roles including F2B Test management & UAT.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careersat.tech/jobs/batch/2026",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "barclays_software_engineer",
+      "role": "Customer Journey Labs Software Engineer - BA4 / Various SE roles",
+      "company": "Barclays",
+      "location": "Bengaluru / Pune, India",
+      "workMode": "Onsite / Hybrid",
+      "ctc": "Not disclosed",
+      "batch": "2024–26 Graduates",
+      "skills": [
+        "Software Engineering",
+        "Java",
+        "Cloud",
+        "QA"
+      ],
+      "eligibility": "Batch 2024–26",
+      "summary": "Multiple Software Engineer, QA Tester, Cloud Platform Engineer and related roles open to early career.",
+      "publishedMillis": 0,
+      "applyUrl": "https://careersat.tech/jobs/batch/2026",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "cognizant_genc_2027",
+      "role": "GenC / GenC Pro / GenC Next (Programmer Analyst Trainee)",
+      "company": "Cognizant",
+      "location": "Pan India (14 cities)",
+      "workMode": "Onsite",
+      "ctc": "4 - 6.75 LPA",
+      "batch": "2027 Graduates",
+      "skills": [
+        "Programming",
+        "Problem Solving",
+        "Software Engineering"
+      ],
+      "eligibility": "2027 B.E/B.Tech/M.E/M.Tech, 60% throughout, no standing arrears; register by 9 Dec 2026",
+      "summary": "Cognizant 2027 on-campus/off-campus hiring on Superset for entry-level engineering roles.",
+      "publishedMillis": 0,
+      "applyUrl": "https://app.joinsuperset.com/company/cognizant/GenC-2027.html",
+      "field": "Tech & Engineering",
+      "type": "Tech"
+    },
+    {
+      "id": "cgt_talent_acquisition",
+      "role": "Talent Acquisition Associate",
+      "company": "CGT Solutions",
+      "location": "Bengaluru, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "BE/BTech Freshers",
+      "skills": [
+        "Recruitment",
+        "Communication",
+        "IT Basics"
+      ],
+      "eligibility": "BE/BTech graduates, 0-1 years",
+      "summary": "Entry-level talent acquisition role.",
+      "publishedMillis": 0,
+      "applyUrl": "https://in.linkedin.com/jobs/view/engineering-graduate-b-e-b-tech-%E2%80%93-fresher-talent-acquisition-associate-at-cgt-solutions-4495398425",
+      "field": "HR & Recruitment",
+      "type": "Full Time"
+    },
+    {
+      "id": "indiamart_sales_exec",
+      "role": "Sales Executive",
+      "company": "IndiaMART",
+      "location": "Mumbai, India",
+      "workMode": "Onsite",
+      "ctc": "Not disclosed",
+      "batch": "MBA Marketing Freshers",
+      "skills": [
+        "Sales",
+        "Field Sales"
+      ],
+      "eligibility": "MBA Marketing freshers",
+      "summary": "Fresher sales executive opportunity.",
+      "publishedMillis": 0,
+      "applyUrl": "https://in.jobrapido.com/jobpreview/4194093530496368640",
+      "field": "Sales",
+      "type": "Full Time"
+    },
+    {
       "id": "mavenir_grad_eng_software",
       "role": "Graduate Engineer, Software",
       "company": "Mavenir",
@@ -11480,42 +12792,6 @@
       "summary": "Software Engineer 2 role at New Relic.",
       "publishedMillis": 0,
       "applyUrl": "https://careersat.tech/jobs/new-relic-software-engineer-2",
-      "field": "Tech & Engineering",
-      "type": "Tech"
-    },
-    {
-      "id": "amazon_sde_i_university",
-      "role": "Software Dev Engineer I (University Talent Acquisition)",
-      "company": "Amazon",
-      "location": "Bengaluru / Hyderabad / Chennai + more, India",
-      "workMode": "Not specified",
-      "ctc": "Not disclosed",
-      "batch": "University / Freshers",
-      "skills": [
-        "Software Development"
-      ],
-      "eligibility": "University graduates / Freshers",
-      "summary": "Software Development Engineer I via Amazon University Talent Acquisition.",
-      "publishedMillis": 0,
-      "applyUrl": "https://careersat.tech/jobs/amazon-software-dev-engineer-i-amazon-university-talent-acquisition",
-      "field": "Tech & Engineering",
-      "type": "Tech"
-    },
-    {
-      "id": "ntt_data_associate_sde",
-      "role": "Associate Software Development Engineer",
-      "company": "NTT DATA",
-      "location": "Hyderabad, India",
-      "workMode": "Not specified",
-      "ctc": "Not disclosed",
-      "batch": "Freshers / Early career",
-      "skills": [
-        "Software Development"
-      ],
-      "eligibility": "Freshers / Early career",
-      "summary": "Associate Software Development Engineer role at NTT DATA.",
-      "publishedMillis": 0,
-      "applyUrl": "https://careersat.tech/jobs/ntt-data-associate-software-development-engineer",
       "field": "Tech & Engineering",
       "type": "Tech"
     },
@@ -12733,25 +14009,6 @@
       "applyUrl": "https://freshershunt.in/off-campus-drive-jobs/",
       "field": "IT Support",
       "type": "Tech"
-    },
-    {
-      "id": "kotak_relationship_officer",
-      "role": "Relationship Officer – Kotak 811 Digital Sales",
-      "company": "Kotak Mahindra Bank",
-      "location": "Pune, India",
-      "workMode": "Not specified",
-      "ctc": "Not disclosed",
-      "batch": "Entry level",
-      "skills": [
-        "Digital Sales",
-        "Banking"
-      ],
-      "eligibility": "Entry level / freshers",
-      "summary": "Relationship Officer for digital sales.",
-      "publishedMillis": 0,
-      "applyUrl": "https://freshershunt.in/off-campus-drive-jobs/",
-      "field": "Banking & Finance",
-      "type": "Non-Tech"
     },
     {
       "id": "hcltech_l1_service_desk",
