@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-06T06:26:00+00:00",
-  "generatedAtIst": "06 Dec 2026, 11:56 AM IST",
+  "generatedAtUtc": "2026-12-06T08:40:00+00:00",
+  "generatedAtIst": "06 Dec 2026, 02:10 PM IST",
   "totalCount": 44,
   "jobs": [
     {
@@ -343,7 +343,7 @@
       "publishedMillis": 1796169600000,
       "applyUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01675975_en",
       "field": "Operations & Customer Support",
-      "type": "Non-Tech"
+      "type": "Tech"
     },
     {
       "id": "amazon_sysde_intern_2027_10498161",
@@ -918,7 +918,7 @@
       "publishedMillis": 0,
       "applyUrl": "https://in.linkedin.com/jobs/view/automation-intern-india-remote-at-home-pick-4494712063",
       "field": "Technology",
-      "type": "Internship"
+      "type": "Tech"
     }
   ]
 }
